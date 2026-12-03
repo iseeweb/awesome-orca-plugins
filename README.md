@@ -1,5 +1,7 @@
 # Awesome Orca Plugins [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**English** | [简体中文](README.zh-CN.md)
+
 > A curated list of plugins, themes and resources for [Orca](https://github.com/stablyai/orca), the agent development environment by Stably.
 
 Orca has a plugin system since 1.4: app and terminal themes, icon themes, syntaxes, language packs, custom editors, sidebar panels, commands and workers that react to agent events. This list collects **691 plugins** (43 official, 648 community) that pass Orca's catalog checks, grouped by what they do and sorted by GitHub stars.
