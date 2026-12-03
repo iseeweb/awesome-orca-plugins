@@ -109,6 +109,10 @@ T = {
     "To get the community catalog inside Orca: Settings → Plugins → Add marketplace, URL `https://github.com/stablyai/orca-community-plugins.git`, ref `main`.", "",
     "Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repository"],
   top="**[⬆ back to top](#contents)**",
+  full_title="Awesome Orca Plugins: full list",
+  curated_note="This page shows the top picks of each category: the {k} plugins with the most GitHub stars (all of them when a category has fewer), plus hand-picked ones. **[See the full list of {n} plugins →](ALL.md)**",
+  all_note="Every plugin in Orca's official and community catalogs, regenerated weekly. **[← Back to the curated list](README.md)**",
+  see_all="→ All {n} in this category",
   res_body=["- [stablyai/orca](https://github.com/stablyai/orca) - Orca itself.",
     "- [stablyai/orca-plugins](https://github.com/stablyai/orca-plugins) - Official plugin catalog, with its contributing guide and review policy.",
     "- [stablyai/orca-community-plugins](https://github.com/stablyai/orca-community-plugins) - Generated catalog of community plugins.",
@@ -129,6 +133,10 @@ T = {
     "在 Orca 里接入社区插件目录：Settings → Plugins → Add marketplace，URL 填 `https://github.com/stablyai/orca-community-plugins.git`，ref 填 `main`。", "",
     "图例：🏅 Stably 官方插件 · ★ 插件源码仓库的 GitHub star 数"],
   top="**[⬆ 回到目录](#目录)**",
+  full_title="Awesome Orca Plugins：完整列表",
+  curated_note="本页只列每类的精选：GitHub star 数最高的{k}个（不足{k}个的分类全部列出），另加人工推荐。**[查看全部{n}个插件的完整列表 →](ALL.zh-CN.md)**",
+  all_note="Orca 官方和社区插件目录里的全部插件，每周自动更新。**[← 回到精选列表](README.zh-CN.md)**",
+  see_all="→ 本类全部{n}个",
   res_body=["- [stablyai/orca](https://github.com/stablyai/orca)：Orca 本体。",
     "- [stablyai/orca-plugins](https://github.com/stablyai/orca-plugins)：官方插件目录，附贡献指南和审核规则。",
     "- [stablyai/orca-community-plugins](https://github.com/stablyai/orca-community-plugins)：自动生成的社区插件目录。",
@@ -139,40 +147,84 @@ T = {
  ),
 }
 
-def render(lang, tr):
+
+TOP_K = 8
+cur_path = os.path.join(REPO, "curation.json")
+cur = json.load(open(cur_path)) if os.path.exists(cur_path) else {}
+PIN, EXCLUDE = list(cur.get("pin", [])), set(cur.get("exclude", []))
+
+def picks(es):
+    es = [e for e in es if e["id"] not in EXCLUDE]
+    pinned = [e for i in PIN for e in es if e["id"] == i]
+    rest = [e for e in es if e["id"] not in PIN]
+    return pinned + rest[: max(0, TOP_K - len(pinned))]
+
+def render(lang, tr, full):
     t = T[lang]
-    sec = (lambda s: ZH_SEC[s]) if lang == "zh" else (lambda s: s)
+    zh = lang == "zh"
+    sec = (lambda s: ZH_SEC[s]) if zh else (lambda s: s)
     n, o = len(entries), sum(e["official"] for e in entries)
-    L = ["# Awesome Orca Plugins [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)", "", t["switch"], "",
-         t["tagline"], "", t["intro"].format(n=n, o=o, c=n - o), "", t["note"].format(d=datetime.date.today().isoformat()), "",
+    other = ("ALL" if full else "README") + (".md" if zh else ".zh-CN.md")
+    switch = t["switch"].replace("README.zh-CN.md", other).replace("README.md", other)
+    title = t["full_title"] if full else "Awesome Orca Plugins"
+    L = [f"# {title} [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)", "", switch, "",
+         t["tagline"], "", t["intro"].format(n=n, o=o, c=n - o), "",
+         (t["all_note"] if full else t["curated_note"].format(k=TOP_K, n=n)), "",
+         t["note"].format(d=datetime.date.today().isoformat()), "",
          f"## {t['contents']}", "", f"- [{t['start']}](#{slug(t['start'])})"]
+    groups = {}
     for s in ORDER:
-        if by.get(s):
-            L.append(f"- [{sec(s)}](#{slug(sec(s))}) ({len(by[s])})")
+        es = sorted(by.get(s, []), key=lambda e: (-e["stars"], e["name"].lower()))
+        if es:
+            groups[s] = (es, es if full else picks(es))
+    for s, (es, shown) in groups.items():
+        cnt = f"{len(es)}" if full or len(shown) == len(es) else f"{len(shown)} / {len(es)}"
+        L.append(f"- [{sec(s)}](#{slug(sec(s))}) ({cnt})")
     for k in ("res", "contrib"):
         L.append(f"- [{t[k]}](#{slug(t[k])})")
     L += ["", f"## {t['start']}", ""] + t["start_body"] + [""]
-    for s in ORDER:
-        es = sorted(by.get(s, []), key=lambda e: (-e["stars"], e["name"].lower()))
-        if not es:
-            continue
+    all_file = "ALL.zh-CN.md" if zh else "ALL.md"
+    for s, (es, shown) in groups.items():
         L += [f"## {sec(s)}", ""]
-        for e in es:
+        for e in shown:
             badge = " 🏅" if e["official"] else ""
             st = f" ★{e['stars']}" if e["stars"] and not e["official"] else ""
-            desc = e["desc"]
-            if lang == "zh" and tr.get(e["id"]):
-                desc = clean(tr[e["id"]], 90)
+            desc = clean(tr[e["id"]], 90) if zh and tr.get(e["id"]) else e["desc"]
             d = f" - {desc}" if desc else ""
             L.append(f"- [{e['name']}]({e['url']}){badge}{st} `{e['id']}`{d}")
-        L += ["", t["top"], ""]
+        L.append("")
+        if not full and len(shown) < len(es):
+            L += [f"[{t['see_all'].format(n=len(es))}]({all_file}#{slug(sec(s))})", ""]
+        L += [t["top"], ""]
     L += [f"## {t['res']}", ""] + t["res_body"] + ["", f"## {t['contrib']}", ""] + t["contrib_body"] + ["",
           f"## {t['lic']}", "", "[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)", ""]
     return "\n".join(L)
 
 zh_path = os.path.join(REPO, "i18n", "zh-CN.json")
 zh = json.load(open(zh_path)) if os.path.exists(zh_path) else {}
-open(os.path.join(REPO, "README.md"), "w").write(render("en", {}))
-open(os.path.join(REPO, "README.zh-CN.md"), "w").write(render("zh", zh))
+for fname, lang, full in (("README.md", "en", False), ("README.zh-CN.md", "zh", False),
+                          ("ALL.md", "en", True), ("ALL.zh-CN.md", "zh", True)):
+    open(os.path.join(REPO, fname), "w").write(render(lang, zh if lang == "zh" else {}, full))
+
+# snapshot + changelog of added / removed plugins
+os.makedirs(os.path.join(REPO, "data"), exist_ok=True)
+snap = os.path.join(REPO, "data", "plugins.json")
+now_ids = sorted(e["id"] for e in entries)
+old_ids = json.load(open(snap)) if os.path.exists(snap) else None
+if old_ids is not None:
+    added, removed = sorted(set(now_ids) - set(old_ids)), sorted(set(old_ids) - set(now_ids))
+    if added or removed:
+        url = {e["id"]: e["url"] for e in entries}
+        block = [f"## {datetime.date.today().isoformat()}", ""]
+        if added:
+            block += [f"Added ({len(added)}):", ""] + [f"- [{i}]({url[i]})" for i in added] + [""]
+        if removed:
+            block += [f"Removed ({len(removed)}):", ""] + [f"- {i}" for i in removed] + [""]
+        cl = os.path.join(REPO, "CHANGELOG.md")
+        prev = open(cl).read().split("\n", 2)[2] if os.path.exists(cl) else ""
+        open(cl, "w").write("# Changelog\n\n" + "\n".join(block) + "\n" + prev)
+        print(f"added {len(added)}, removed {len(removed)}")
+json.dump(now_ids, open(snap, "w"), indent=0)
+
 missing = [e["id"] for e in entries if e["desc"] and not zh.get(e["id"])]
 print(len(entries), "plugins; zh missing:", len(missing), missing[:10])

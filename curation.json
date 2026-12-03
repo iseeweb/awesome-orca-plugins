@@ -1,0 +1,5 @@
+{
+  "_comment": "pin: ids shown first in their category on the curated README (in this order). exclude: ids hidden from the curated README (still in ALL.md).",
+  "pin": [],
+  "exclude": []
+}
