@@ -1,0 +1,44 @@
+name: Weekly update
+
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # every Monday 01:00 UTC (09:00 Beijing)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download catalogs
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/orca-cat
+          C=https://raw.githubusercontent.com/stablyai/orca-community-plugins/main
+          curl -fsSL "$C/orca-catalog.json" -o /tmp/orca-cat/community.json
+          curl -fsSL "$C/directory.json"    -o /tmp/orca-cat/directory.json
+          curl -fsSL "$C/status.json"       -o /tmp/orca-cat/status.json
+          curl -fsSL https://raw.githubusercontent.com/stablyai/orca-plugins/main/orca-catalog.json -o /tmp/orca-cat/official.json
+          for f in /tmp/orca-cat/*.json; do python -c "import json,sys; json.load(open(sys.argv[1]))" "$f"; done
+
+      - name: Regenerate lists
+        run: python scripts/generate.py /tmp/orca-cat . | tee /tmp/gen.log
+
+      - name: Commit if anything besides the date changed
+        run: |
+          if git diff --quiet -I 'Last updated' -I '最后更新'; then
+            echo "No changes"; git checkout -- .; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: weekly update from Orca catalogs" -m "$(cat /tmp/gen.log)"
+          git push
