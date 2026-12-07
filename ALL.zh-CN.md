@@ -4,31 +4,31 @@
 
 > [Orca](https://github.com/stablyai/orca)（Stably 出品的 AI 编程代理开发环境）的插件、主题与资源精选列表。
 
-Orca 从 1.4 版起支持插件：界面主题、终端主题、图标主题、语法高亮、界面语言包、自定义编辑器、侧边栏面板、命令，以及响应代理事件的后台程序。本列表收录了通过 Orca 插件目录检查的 **737 个插件**（官方43个、社区694个），按用途分类，每类按 GitHub star 数排序。
+Orca 从 1.4 版起支持插件：界面主题、终端主题、图标主题、语法高亮、界面语言包、自定义编辑器、侧边栏面板、命令，以及响应代理事件的后台程序。本列表收录了通过 Orca 插件目录检查的 **775 个插件**（官方43个、社区732个），按用途分类，每类按 GitHub star 数排序。
 
 Orca 官方和社区插件目录里的全部插件，每周自动更新。**[← 回到精选列表](README.zh-CN.md)**
 
-*最后更新：2026-12-05。本列表与 Stably 公司无隶属关系。* 注意：这里说的是 Stably 的 Orca，不是笔记软件 [Orca Note](https://github.com/sethyuan/awesome-orcanote)、3D 打印切片软件 OrcaSlicer，也不是 GNOME 的 Orca 读屏软件。插件说明由英文原文翻译，以插件仓库原文为准。
+*最后更新：2026-12-07。本列表与 Stably 公司无隶属关系。* 注意：这里说的是 Stably 的 Orca，不是笔记软件 [Orca Note](https://github.com/sethyuan/awesome-orcanote)、3D 打印切片软件 OrcaSlicer，也不是 GNOME 的 Orca 读屏软件。插件说明由英文原文翻译，以插件仓库原文为准。
 
 ## 目录
 
 - [快速上手](#快速上手)
-- [代理监控与编排](#代理监控与编排) (79)
-- [用量、额度与账号](#用量额度与账号) (80)
-- [Git、PR 与代码评审](#gitpr-与代码评审) (104)
-- [任务、工单与项目管理](#任务工单与项目管理) (45)
-- [提示词、技能与 MCP](#提示词技能与-mcp) (20)
-- [数据库、API 与数据](#数据库api-与数据) (31)
-- [预览、文档与图表](#预览文档与图表) (43)
+- [代理监控与编排](#代理监控与编排) (84)
+- [用量、额度与账号](#用量额度与账号) (81)
+- [Git、PR 与代码评审](#gitpr-与代码评审) (112)
+- [任务、工单与项目管理](#任务工单与项目管理) (47)
+- [提示词、技能与 MCP](#提示词技能与-mcp) (22)
+- [数据库、API 与数据](#数据库api-与数据) (33)
+- [预览、文档与图表](#预览文档与图表) (44)
 - [系统、终端与运行环境](#系统终端与运行环境) (29)
-- [通知与第三方集成](#通知与第三方集成) (11)
-- [其他工具](#其他工具) (103)
+- [通知与第三方集成](#通知与第三方集成) (12)
+- [其他工具](#其他工具) (112)
 - [自定义编辑器](#自定义编辑器) (5)
-- [界面主题](#界面主题) (101)
+- [界面主题](#界面主题) (103)
 - [终端主题](#终端主题) (5)
 - [图标主题](#图标主题) (11)
-- [编程语言支持与语法高亮](#编程语言支持与语法高亮) (44)
-- [界面语言包](#界面语言包) (9)
+- [编程语言支持与语法高亮](#编程语言支持与语法高亮) (46)
+- [界面语言包](#界面语言包) (12)
 - [工作区虚拟机配方](#工作区虚拟机配方) (11)
 - [游戏与娱乐](#游戏与娱乐) (6)
 - [相关资源](#相关资源)
@@ -51,11 +51,10 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 
 ## 代理监控与编排
 
-- [Agent Inbox](https://github.com/felix-lj-ct/orca-agent-inbox) ★17 `felix-lj-ct.agent-inbox` - 你的代理和脚本在等你处理的事项，集中在一个侧边栏面板里：它们在看板上搁置的工作区及原因，以及它们发来的消息。它们会在你工作流中需要你的节点调用同一个CLI。
-- [Office Tycoon for Orca](https://github.com/palulabs/orca-tycoon) ★10 `palulabs.office-tycoon` - 你Orca主机上的每个代理，都是大亨经营风格办公室里的一个像素小员工。
+- [Office Tycoon for Orca](https://github.com/palulabs/orca-tycoon) ★12 `palulabs.office-tycoon` - 你Orca主机上的每个代理，都是大亨经营风格办公室里的一个像素小员工。
 - [Agent Center](https://github.com/klausbegnis/agent-center) ★8 `klausbegnis.agent-center` - 每个项目一间酒馆，你的代理是演绎自己工作的角色。可以只是看着它们，也可以开启放置自动战斗：等级和战利品、不断成长的聚落和城市、特质、成就、每日任务、图鉴和Boss地牢。
 - [Agent Deck for Orca](https://github.com/1am/orca-agent-deck) ★8 `1am.agent-deck` - 一眼看出哪个Orca代理需要你。每个窗格对应一个Stream Deck按键，显示其状态，按下即可聚焦该窗格。
-- [Open Source Health](https://github.com/eddiejaoude/orca-plugin-oss-health) ★5 `eddiejaoude.oss-health` - Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.
+- [Open Source Health](https://github.com/eddiejaoude/orca-plugin-oss-health) ★6 `eddiejaoude.oss-health` - Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.
 - [Bot Office](https://github.com/tornadodai/orca-bot-office) ★3 `tornadodai.bot-office` - 2.5D插画风办公大楼，加内置的机器人人才市场（24个官方模板、一键分享脱敏包、点赞和原生雇用）、交互式决策回复，以及SVG团队分析仪表盘。
 - [Pixel Base](https://github.com/chantawatthanyaphattharin/pixel-base) ★3 `chantawatthanyaphattharin.pixel-base` - 为你的AI代理打造的等距像素风虚拟办公室。在Orca里运行的每个代理都变成一个小办公室员工：工作时坐在桌前，等你时举起“?”，被阻塞时喊出“!”，空闲时溜达到休息区。点击角色可查…
 - [WeChat ClawBot](https://github.com/lukechu88/orca-weixin) ★3 `lukechu88.weixin-clawbot` - 把微信ClawBot（腾讯官方iLink协议）直接连接到你本地的Orca机器人：扫码登录、多机器人路由，以及零云中转的媒体传输。
@@ -63,6 +62,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Agent Network](https://github.com/erom/orca-plugin-agent-network) ★2 `erom.agent-network` - 让Orca工作区里的编码代理互相发消息：为每个harness安装队友说明，并显示每个工作区的代理及其最新消息。
 - [Agent Profiles](https://github.com/erom/orca-plugin-agent-profiles) ★2 `erom.agent-profiles` - 用保存的配置启动Orca的代理：模型、推理强度、额外参数，对Claude还可指定Ollama或OpenRouter等提供商。
 - [Before / After](https://github.com/manasbhati24/orca-before-after) ★2 `manasbhati24.before-after` - 保存你的代理修改过的Figma界面，并让你在修改前后版本之间来回对比。
+- [Cyber HQ Radar](https://github.com/peterhiroshi-hub/cyber-hq-radar) ★2 `peterhiroshi-hub.cyber-hq-radar` - Orca的一体式赛博朋克机群指挥仪表盘：实时机器人、多主机worker、实时CPU/内存/磁盘/GPU仪表、引擎构成图标、全屏墙板，以及1080p视频导出。
 - [Harness Switchboard](https://github.com/pawelkiszczak/harness-switchboard) ★2 `pawelkiszczak.harness-switchboard` - Route local inference engines (oMLX, Ollama, LM Studio, llama.cpp, vLLM, MLX) into any coding agent harness from Orca's right sidebar.
 - [Stream Deck Bridge](https://github.com/crilofer/orca-streamdeck) ★2 `crilofer.streamdeck-bridge` - 在Elgato Stream Deck上显示你的代理和机器人：按键上显示其状态，点按可打开工作区或机器人，跳转到某个代理或启动一个代理。
 - [Agent Claude Managed](https://github.com/erom/orca-plugin-cma) ★1 `erom.agent-claude-managed` - 在Orca里浏览你的Claude Managed Agents并操控它们的会话。
@@ -87,6 +87,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [WakaTime for Orca](https://github.com/nknwns/orca-wakatime) ★1 `nknwns.wakatime` - 非官方WakaTime集成：在Orca处于焦点时，跟踪聚焦文件、保存、终端、内置浏览器和AI代理上花费的时间。数据只会发送到你自己的WakaTime账号。
 - [微信 ClawBot](https://github.com/loqiu/orca-wechat-bridge) ★1 `loqiu.wechat-binding` - 将本人微信的一对一对话连接到所选 Orca Bot。
 - [Agent CLI Permissions](https://github.com/klcd/agent-cli-permissions) `klcd.agent-permissions` - 查看规范的.agents/permissions/*.yml CLI命令规则（DENY > ASK > ALLOW），按权限组测试命令，并把它们同步到兼容的AI编码代理（Clau…
+- [Agent Inbox](https://github.com/felix-lj-ct/orca-agent-inbox) `felix-lj-ct.agent-inbox` - 你的代理和脚本在等你处理的事项，集中在一个侧边栏面板里：它们在看板上搁置的工作区及原因，以及它们发来的消息。它们会在你工作流中需要你的节点调用同一个CLI。
 - [Agent Roster](https://github.com/balakumardev/orca-agent-roster) `balakumardev.agent-roster` - 把Orca的Activity视图放进独立的侧边栏窗格，显示真实的会话标题，并提供在代理之间循环切换的快捷键。
 - [Agent Split](https://github.com/aminechr54/orca-agent-split) `aminechr54.agent-split` - 一个快捷键即可把当前终端向右拆分，并在新窗格里启动你的编码代理（claude、codex或任何命令）。可配置两个槽位，另有状态栏按钮。
 - [Agent Supervisor](https://github.com/juanikitro/orca-agent-supervisor) `juanikitro.agent-supervisor` - Supervise every coding agent across every Orca project: a board per project (Needs attention, Working, Completed), a needs-me queue, a graph of projects,…
@@ -97,18 +98,20 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Auto Collapse](https://github.com/rolottr/orca-collapse) `rolottr.auto-collapse` - 自动折叠你已查看过的侧边栏项目：没有未读内容，没有代理在工作或等待，且不是你当前所在的工作区。有事需要你时项目会重新展开。
 - [Bot Inbox](https://github.com/ablause/orca-bot-inbox) `ablause.bot-inbox` - 把所有Orca机器人在等你处理的事项集中到一个侧边栏面板，最需要你的排在最前。可直接在面板里回答机器人的问题，把事项推迟到明天或下周，查看相关PR，并在状态栏统计需要你处理的数量。
 - [Bot Projects Board](https://github.com/aprilvkuo/bot-projects-board) `aprilvkuo.bot-projects-board` - 右侧边栏看板，跟随当前活动的Orca机器人，发现并接管Orca托管和外部（agy/claude/codex）的会话，支持自动或手动会话分类、分组视图，以及结构化JSON分析导出。
-- [Bot 市场](https://github.com/aorz/bot-market) `aorz.bot-market` - 在侧边栏浏览、筛选 Orca Bot 市场，一键复制可粘贴给任意 bot 的安装指引。
+- [Bot 市场](https://github.com/aorz/bot-market) `aorz.bot-market` - 在侧边栏浏览、筛选 Orca Bot 市场，一键复制可粘贴给任意 bot 执行的安装指引。
 - [Colab GPU (Community) for Orca](https://github.com/vzxxbacq/orca-colab) `vzxxbacq.colab` - 为Claude Code、Codex和你其他的Orca代理提供Google Colab GPU：启动T4、L4或A100运行时，同步代码，运行训练任务并取回结果。
 - [Coordinator Board](https://github.com/hseunghwan/orca-coordinator-board) `hseunghwan.coordinator-board` - 按项目对代理会话分组，并回答在等你的那些，可在侧边栏面板或全宽仪表盘标签页中进行。
 - [Design canvas](https://github.com/lilykos/orca-design) `lilykos.design-canvas` - 人和代理共同设计的地方：画布上的HTML画板，带评论、编辑和微调，由代理修订。
 - [Dorca](https://github.com/nurollinsiii/dorca) `nurollinsiii.dorca` - Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to…
 - [Event Storming Modeler](https://github.com/miragon/orca-modelers) `miragon.event-storming-modeler` - 把.storm文件作为事件风暴看板打开：用便签、备注和箭头建模，并让代理对文件的修改与你的合并在一起。
+- [Inplain](https://github.com/io-oi-ai/inplain-orca) `io-oi-ai.inplain` - Create decks, documents, and dashboards with the agents in Orca, then open and share them from an Inplain sidebar.
 - [Island for Orca](https://github.com/leo-ni88/orca-island) `leo-ni88.agent-island` - MacOS上Orca的刘海风格灵动岛：一眼看出哪些代理需要你、已完成或失败，并直接跳转过去。
 - [Jig](https://github.com/jig-harness/orca-plugin) `jig-harness.jig` - 当使用Jig的仓库里某个代理停下来等待输入或完成时，唤醒Jig的调度器，并显示这次触发做了什么。
 - [Kittens Arcade](https://github.com/angtdiaz/kittens-arcade) `angtdiaz.kittens-arcade` - 小猫玩的像素风游戏，在等待代理时玩：Catching Kittens、Kitten Pairs和Kitten Maze。每局游戏获得的金币可为你的小猫买外套和帽子，为它的家买家具…
-- [Looknme Dam](https://github.com/meteorpark/looknmedam) `meteorpark.looknmedam` - See which agent sessions across all Orca workspaces need your approval or just finished, as character chips in the sidebar and a status bar summary. Click or…
+- [Looknme Dam](https://github.com/meteorpark/looknmedam) `meteorpark.looknmedam` - See which agent sessions across all Orca workspaces need your approval or just finished, as character chips in the sidebar (Dam, or your own picture) and a…
 - [Luban Chat](https://github.com/eppen/luban-orca-plugin) `eppen.luban-chat` - 通过ACP在侧边栏面板里运行Luban编码代理，无需终端，也不占用借来的代理槽位。
 - [MIST Pet](https://github.com/crunchysoul/mist-pet) `crunchysoul.mist-pet` - A floating Pantheon-inspired MIST companion in your Orca sidebar. Pet her, feed her light, and watch her react live to your workspace agents.
+- [Needs You Inbox](https://github.com/zhucl1006/orca-needs-you-inbox) `zhucl1006.needs-you-inbox` - 统一聚合所有 Orca Bot 待你审批/决策事项，支持底部状态栏计数、桌面通知与侧边栏一键批复。
 - [Open Artifact](https://github.com/jimliu/open-artifact-orca) `jimliu.open-artifact` - 由你Orca终端里的代理生成的实时、可编辑、可评论的产物（幻灯片、设计、白板、文档、仪表盘）：页面在Orca的浏览器中打开，评论会传回创建它们的代理。
 - [Orcaffein](https://github.com/canhta/orcaffein) `canhta.orcaffein` - 在Orca代理工作期间，让你的MacBook合盖后保持唤醒。仅限macOS。
 - [PI Workflow Status](https://github.com/dom8509/pi-workflow-status) `dom8509.pi-workflow-status` - 在Orca里监控由pi-agent-suite驱动的Pi工作流：带工作流标签的代理活动列表，以及所选代理的流水线，显示已完成、当前和待处理的阶段。
@@ -123,6 +126,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Roundtable](https://github.com/yubinfengjjd/orca-roundtable) `yubinfengjjd.roundtable` - 原生聊天圆桌会议：在Orca聊天里调用$roundtable。主持代理通过原生调度组织独立提案、交叉质询和明确版本的共识；这个受信任的worker只负责注册技能并自检。没有面板界…
 - [Seodraft](https://github.com/ch0rch/seodraft-orca) `ch0rch.seodraft` - 在Orca里运行你的seodraft内容流水线：流水线、内容地图、证据、档案、代理例程，以及你的代理在seodraft中所做操作的动态流。
 - [Session Board](https://github.com/yoshhiide/orca-plugin-session-board) `yoshhiide.session-board` - 在侧边栏同时跟踪机器人的工作和常规Orca会话。
+- [Smart Chat Namer](https://github.com/fireworkofsummer/smart-chat-namer) `fireworkofsummer.smart-chat-namer` - AI-powered conversation naming for Orca native chats and terminal agents. Supports OpenAI, DeepSeek, OpenRouter, Gemini, Anthropic, Ollama, and local agent…
 - [TAPD 待办](https://github.com/li363920783/orca-tapd-todo) `li363920783.tapd-todo` - 在 Orca 右栏查看指派给你的 TAPD 缺陷与需求，筛选、看详情，并一键派给 Orca agent。
 - [Terminal Session Title](https://github.com/zl-liu713/orca-terminal-session-title) `zl-liu713.terminal-session-title` - Automatically keeps Orca terminal tab and pane titles synced with the active AI agent session name across Antigravity, Codex, Claude Code, Trae, and all other…
 - [Test Runner](https://github.com/h00ns/test-runner-for-orca) `h00ns.test-runner` - 在侧边栏运行工作区的测试，代理完成后重新运行相关测试，并把失败结果反馈给代理。自动识别Vitest、Jest、Playwright、Cypress、Gradle、Maven和py…
@@ -130,22 +134,24 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Vault Secrets](https://github.com/fernando24164/vault-secrets) `fernando24164.vault-secrets` - Secret management: an encrypted vault, private 24-hour hand-offs to agents, and opt-in env injection into agent launches.
 - [Wardley Maps Modeler](https://github.com/miragon/orca-modelers) `miragon.wardley-maps-modeler` - 把.wmap和.owm文件作为Wardley地图打开：把组件放在演化轴上，画出它们的依赖，并让代理对文件的修改与你的合并在一起。
 - [Workspace Namer](https://github.com/zifengjiang/orca-workspace-namer) `zifengjiang.workspace-namer` - 代理停止后，根据该对话被要求做的事重命名对话标签页。工作区保留原名。
+- [办公室平面图](https://github.com/li363920783/orca-office-panel) `li363920783.office-panel` - 把 Orca 的 bot 和 worker 画成一张办公室平面图：每个 bot 一间办公室，worker 是工位上的员工，工作 / 举手 / 空闲 / 已回收一眼看清，点员工可看详情并下发指令。
 
 **[⬆ 回到目录](#目录)**
 
 ## 用量、额度与账号
 
-- [Fleet Monitor](https://github.com/mswdev/orca-fleet-monitor) ★58 `mswdev.fleet-monitor` - Orca的系统监控：显示本机和所有已配对远程服务器的实时CPU使用率、每核负载和内存使用情况（RAM、swap、内存压力）。就像为你所有机器准备的活动监视器或任务管理器：性能监控…
+- [Fleet Monitor](https://github.com/mswdev/orca-fleet-monitor) ★64 `mswdev.fleet-monitor` - Orca的系统监控：显示本机和所有已配对远程服务器的实时CPU使用率、每核负载和内存使用情况（RAM、swap、内存压力）。就像为你所有机器准备的活动监视器或任务管理器：性能监控…
 - [Pitwall](https://github.com/sonthh/orca-pitwall) ★15 `sonthh.pitwall` - 为你的编码代理打造的实时维修站：在Orca右侧边栏显示上下文、成本、子代理和每次工具调用。只读，本地运行，不联网。
 - [Claude Accounts](https://github.com/baroned1707/orca-claude-accounts) ★14 `baroned1707.claude-accounts` - 添加、标注、更新、删除和切换Claude Code账号（一年有效期的`claude setup-token`令牌保存在系统密钥存储中），带令牌检查和各账号用量。侧边栏面板可用于桌…
 - [Agent Pool & Test Queue](https://github.com/victorstochero/orca-agent-pool) ★8 `victorstochero.agent-pool` - 按各账号剩余的额度，把代理工作分摊到你的Claude、Codex和其他账号上，并让所有测试走同一个全机器范围的队列，避免并行worktree让机器过载或共用测试数据库。
+- [Bot Metrics](https://github.com/ngoclinh93qt/orca-bot-metrics) ★6 `ngoclinh93qt.bot-metrics` - 查看你代理的令牌花到了哪里：启动上下文、工具输出、重复读取，以及没找到活干的运行，按机器人、工位、PR和运行统计，并可回放每一次模型调用。读取本机上的Claude…
 - [Usage Insights](https://github.com/etherll/orca-usage-insights) ★5 `etherll.usage-insights` - 按日、项目、模型和机器查看你的Claude Code、Codex和OpenCode令牌用量及估算API成本图表，另有费用去向明细，细到文件或命令，并附带可让代理解释高成本模式的提…
-- [Bot Metrics](https://github.com/ngoclinh93qt/orca-bot-metrics) ★4 `ngoclinh93qt.bot-metrics` - 查看你代理的令牌花到了哪里：启动上下文、工具输出、重复读取，以及没找到活干的运行，按机器人、工位、PR和运行统计，并可回放每一次模型调用。读取本机上的Claude…
 - [Dev Toolbox](https://github.com/thailoc-dev/orca-dev-toolbox) ★4 `thailoc-dev.dev-toolbox` - Orca侧边栏里的49款离线开发者工具：JWT、证书、Docker run转Compose、JSON diff、TOML、密钥脱敏、LLM令牌计数器、ANSI日志清理、cron、…
 - [Skill Usage](https://github.com/brodesigns/orca-skill-usage) ★4 `brodesigns.skill-usage` - 按项目查看你在Claude Code、Codex和Gemini中真正用到了哪些技能、MCP服务器、代理和插件，以及未使用的那些占用了多少上下文令牌。支持英语、德语和西班牙语。仅限…
 - [QuotaMax](https://github.com/desk36hq/quotamax) ★3 `desk36hq.quotamax` - 实时额度节奏、带“应用”按钮的模型与思考推荐，以及你各个AI编码订阅按API价格折算的成本估算。
 - [Agent Accounts](https://github.com/anhvangiang/orca-agent-accounts) ★2 `anhvangiang.agent-accounts` - 为每个仓库、工作区或标签页选择运行代理所用的Claude Code和Codex账号，使用你在Orca里添加的账号。可把正在运行的Claude标签页切换到另一个账号。仅限macOS。
 - [Antigravity & Agent Quotas](https://github.com/dastyx-t/antigravity-quotas) ★2 `dastyx-t.antigravity-quotas` - Safe, on-demand Antigravity 5-hour and weekly quota tracker (via official agy /usage) with customizable widgets and cross-agent session stats.
+- [Antigravity Flow](https://github.com/mqnoy/orca-antigravity-flow) ★2 `mqnoy.antigravity-flow` - 面向Antigravity（agy）的敏捷工作流、多代理流水线、隔离的账号切换、可自定义的角色、功能使用监控，以及与Orca工作区看板的集成。
 - [Cloudflare Relay](https://github.com/truongthanhquan/orca-cloudflare-relay-plugin) ★2 `truongthanhquan.cloudflare-relay` - 通过你的免费Cloudflare账号，从任何地方把Orca Mobile连接到这台桌面。安装后，点击状态栏里的“设置中继”（云图标）（或运行“设置/打开面板”）并按三步操作。手机…
 - [Grazr](https://github.com/senadaruc/orca-grazr) ★2 `senadaruc.grazr` - 当使用额度窗口快用完时，在你的各台主机之间自动轮换系统默认的Claude Code账号（grazr引擎），并带系统弹出提示。
 - [Painel de Trabalho](https://github.com/diegohonorio/orca-painel) ★2 `diegohonorio.painel-trabalho` - 按日、周、月查看你做了什么（Claude Code和Codex的时长、令牌、估算成本、提交、番茄钟、待办），每个文件夹里打开的聊天，另有轻量的系统视图：CPU、GPU、内存、占用…
@@ -155,7 +161,6 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Account Failover](https://github.com/mel0day/account-failover) ★1 `mel0day.account-failover` - 在Antigravity、Claude、Codex、OpenCode和Devin上，遇到5小时和每周额度限制时自动切换订阅账号，无需轮询。
 - [Agy-dart Monitor for Orca](https://github.com/ghxxaqtv/agy-dart-monitor) ★1 `ghxxaqtv.agy-dart-monitor` - 非官方的Orca侧边栏和状态栏监控，面向Antigravity agy-dart（作者zou172866）：实时上下文窗口、KV缓存、估算令牌成本、会话性能（TTFT和tok/s…
 - [Antigravity Auto-Switcher](https://github.com/syharipf/orca-agy-rotator) ★1 `syharipf.antigravity-rotator` - 为Orca ADE上的Antigravity提供账号轮换和自动恢复。遇到速率限制（429 / RESOURCE_EXHAUSTED）时切换到用量最低的账号。
-- [Antigravity Flow](https://github.com/mqnoy/orca-antigravity-flow) ★1 `mqnoy.antigravity-flow` - 面向Antigravity（agy）的敏捷工作流、多代理流水线、隔离的账号切换、可自定义的角色、功能使用监控，以及与Orca工作区看板的集成。
 - [Antigravity Usage](https://github.com/devdog-lab/antigravity_usage_plugin) ★1 `devdog-lab.antigravity-usage` - 非官方macOS插件，在Orca里显示Antigravity CLI的额度用量。
 - [Bot Spend Tracker](https://github.com/guilhermehs2/bot-metrics) ★1 `guilhermehs2.bot-spend-tracker` - 按周或按月查看你的Orca机器人的成本、耗时和成果，钱花在哪里，以及节省思路，支持任意币种。Claude Code为精确成本，其他代理为基于令牌的估算。
 - [Claude Trajectory](https://github.com/chrisluo5311/orca-claude-trajectory) ★1 `chrisluo5311.claude-trajectory` - 逐个请求查看一次Claude Code会话做了什么：提示词、模型请求、工具调用和子代理，附带令牌数和耗时，适配Orca的浅色和深色主题。在本地读取记录，只读。
@@ -172,11 +177,9 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Agent Token Monitor](https://github.com/shenkegs/orca-agent-token-monitor) `shenkegs.agent-token-monitor` - 当前Orca代理会话（opencode、pi、omp或Orca跟踪的任何代理）的实时每秒令牌数，带每步速率、令牌明细和可配置的标价成本计算。
 - [Agent Trace](https://github.com/jalarrea2/orca-agent-trace) `jalarrea2.agent-trace` - 代理的实时动画运行视图：每个活动工作区显示为代理和子代理的树，带状态、模型、令牌、估算成本和耗时，另有代理之间消息的时序图、追踪时间线和事件日志。Orca运行的任何代理都会显示其…
 - [AGY Usage](https://github.com/heycqing/orca-agy-usage) `heycqing.agy-usage-local` - 在Orca状态栏显示的本地轻量Antigravity CLI（agy）额度监控。
-- [AI Token Ranking](https://github.com/quddlr9015/ai-token-ranking) `quddlr9015.ai-token-ranking` - 你编码所用的每个AI（Claude、GPT、Gemini、Grok、DeepSeek、Qwen等）的令牌用量、成本和排行榜，按个人和国家在世界地图上显示。读取Claude…
 - [AI 用量](https://github.com/zhanxiaogao/orca-ai-usage) `zhanxiaogao.ai-usage` - 统计本机 Claude Code、Codex、Antigravity 与 Gemini CLI 的 Token 用量、估算费用与生成速度。
 - [Antigravity Usage](https://github.com/marciusmcflay/antigravity-usage) `marciusmcflay.antigravity-usage` - 在底部栏和侧边面板显示Antigravity的使用额度，含模型分组和重置时间。
 - [Antigravity Usage for Windows](https://github.com/sunm233/antigravity-usage-win) `sunm233.antigravity-usage-win` - Antigravity CLI quotas in the Windows Orca status bar.
-- [Auto Compact](https://github.com/devopsfortunato/orca-auto-compact) `devopsfortunato.auto-compact` - 当实时上下文用量超过可配置的阈值（默认200k）时，在所有Orca harness中自动压缩空闲的CLI代理终端会话。
 - [Claude Auto-switch](https://github.com/ivanmunozruiz/orca-claude-autoswitch) `ivanmunozruiz.claude-autoswitch` - 当当前活动的Claude账号接近5小时或每周限额时，把Orca切换到你在Orca里添加的另一个Claude账号。它从不读取或存储令牌：由Orca完成登录和切换。
 - [Claude Pin](https://github.com/tourbut/claude-pin) `tourbut.claude-pin` - 为每个项目固定一个Claude Code账号。Orca在已固定的项目中启动的代理会使用该账号。非官方；与Anthropic无关联，也未获其认可。
 - [CLIProxy Usage](https://github.com/shumkov/orca-cliproxy-usage) `shumkov.cliproxy-usage` - 跨本地和SSH连接的CLIProxy主机，查看Codex和Claude账号用量。
@@ -190,10 +193,13 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Gemini Quota](https://github.com/sim0nj/orca-gemini-quota) `sim0nj.gemini-quota` - Live Antigravity Gemini 5-hour and weekly quota in Orca's status bar, powered by agy usage.
 - [GenCode Usage](https://github.com/flybywind2/gencode-usage) `flybywind2.gencode-usage` - 在Orca状态栏和侧边栏面板显示GenCode（Genspark）的令牌/成本用量和额度池等级（GREEN/YELLOW/RED/EXHAUSTED），支持本地或SSH。
 - [Go Quota](https://github.com/bawakul/orca-go-quota) `bawakul.go-quota` - 在侧边栏面板和状态栏查看你的OpenCode Go套餐用量：滚动、每周和每月额度及重置时间。使用你的API密钥，无需折腾浏览器Cookie。
+- [League of Tokens](https://github.com/quddlr9015/ai-token-ranking) `quddlr9015.ai-token-ranking` - 你编码所用的每个AI（Claude、GPT、Gemini、Grok、DeepSeek、Qwen等）的令牌用量、成本和排行榜，按个人和国家在世界地图上显示。读取Claude…
+- [LiteLLM Usage](https://github.com/anhvangiang/orca-litellm-usage) `anhvangiang.litellm-usage` - Budget and usage for your LiteLLM virtual keys, in a sidebar panel and the status bar.
 - [Live Usage](https://github.com/apple-ouyang/orca-live-usage) `apple-ouyang.live-usage` - 在Orca状态栏和侧边栏面板中显示本地AI编码代理（Claude Code、Codex、Pi、Grok、DSH、Droid）的实时解码速度（tok/s）、缓存命中率、TTFT和近…
 - [LLM Router for Orca](https://github.com/addisflava/orca-llm-router) `addisflava.llm-router` - 在Orca里集中使用你所有的订阅和API额度，让任何提供商、任何编码套餐都能用在任何代理上，无需离开Orca。功能包括：多密钥凭据池与平滑加权轮换、优先级分层、把不同提供商路由到…
-- [Magpie](https://github.com/seigann/orca-magpie-usage) `seigann.magpie-usage` - Monitor model usage, remaining quotas, and recent requests.
+- [Magpie](https://github.com/seigann/orca-magpie-usage) `seigann.magpie-usage` - See the latest request's model, output speed, time to first token, and duration in Orca's status bar. Open the sidebar to switch servers for model usage,…
 - [Magpie Quotas](https://github.com/renhaha6/magpie-orca-quotas) `renhaha6.magpie-quotas` - 在 Orca 底部状态栏与侧边栏中实时显示 Magpie 配置的 AI 订阅配额与重置时间（支持本机与 Tailscale/局域网远程访问）。
+- [Monid](https://github.com/aniket-508/monid-orca-plugin) `aniket-508.monid` - Quote cards, a spend guard, Flow boards, Studio model comparison and a balance chip for Monid's pay-per-call tool catalog, for the agents Orca runs.
 - [Muse Usage](https://github.com/harsh97/muse-usage) `harsh97.muse-usage` - 在Orca状态栏显示你的Muse订阅用量（窗口和每周）：已用百分比和距重置的时间。它读取本地muse CLI，该CLI必须已安装并登录，且不发出任何网络请求。
 - [NaN Credits](https://github.com/javierorp/orca-nan-credits) `javierorp.nan-credits` - 在Orca状态栏显示你的NaN Cloud额度用量，面板里有计费周期、剩余额度和额度包、各模型用量以及你的API密钥。本项目与NaN无关联。
 - [NeuralWatt Usage](https://github.com/rzkmak/orca-neuralwatt-usage) `rzkmak.neuralwatt-usage` - 在Orca状态栏显示NeuralWatt的额度、花费和额度余额。
@@ -206,13 +212,13 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Pi Token 用量](https://github.com/bourras6ue/orca-pi-token-usage) `bourras6ue.pi-token-usage` - 跟随当前 Orca 工作区（支持本机与已配对远端服务器）展示 Pi 会话总用量、活跃模型汇总、每轮与逐请求明细及折叠原文。
 - [Pixel Office](https://github.com/lielinah/orca-pixel-office) `lielinah.pixel-office` - 像素风办公室，每个Orca代理是一个角色，每个项目有一个房间，并带账号徽章和用量限额看板。
 - [Quota Dashboard](https://github.com/gaket/orca-quota-dashboard) `gaket.quota-dashboard` - 读取本地额度，导入快照，或刷新明确配置的私有SSH额度源。worker以你的系统权限运行。
+- [Quota Forecast](https://github.com/isquyet/orca-quota-forecast) `isquyet.quota-forecast` - Codex, Claude, and Antigravity quota monitoring, capacity recovery forecast, and Direct CPA management for Orca.
 - [Straude for Orca](https://github.com/alexesprit/orca-straude) `alexesprit.straude` - 在Orca里查看Straude的每日花费、令牌用量、个人资料和排名。
 - [Token Pulse](https://github.com/wilsonliu123/orca-token-used) `wilsonliu123.token-pulse` - 在Claude Code、Codex、Gemini和Antigravity上实时显示令牌用量、生成TPS、实时模型成本，以及5小时/每周额度仪表。读取本地代理记录和Orca元数据…
 - [Tube](https://github.com/net-runners-com/tube) `net-runners-com.tube` - 在Orca侧边栏使用YouTube：浏览、搜索和观看视频、Shorts和直播，带Lofi音乐播放器模式、字幕、播放列表和你的账号。需要yt-dlp。
 - [Usage Companion](https://github.com/renanluiz/usage-companion) `renanluiz.limits-tracker` - 你的Claude 5小时和每周限额、一周内的使用节奏、技能使用情况和每日令牌数。
 - [Usage Status Bar (Codex · Claude · AGY)](https://github.com/jajaspider/orca-usage-statusbar) `jajaspider.usage-statusbar` - 在Orca底部状态栏、卡片仪表盘面板和移动网页视图中显示Codex、Claude和Antigravity（agy）的剩余用量限额。
 - [Workflow-Fortschritt](https://github.com/patrickschababerle/orca-plugins) `patrickschababerle.workflow-progress` - 按任务而非代理调用来显示运行中的Claude Code工作流进度：阶段、运行时间、剩余时间、模型、令牌、旁观单个代理，以及跳转到会话。
-- [Worktree-Skills](https://github.com/allgorithm/worktree-skills) `allgorithm.worktree-skills` - 显示每个worktree的技能、磁盘占用和正在运行的代理。卸载只是把SKILL.md重命名为SKILL.md.unloaded，不会删除任何内容。
 - [ZAI Usage](https://github.com/pinion05/coffinfish) `pinion05.zai-usage` - 在侧边栏和状态栏显示GLM Coding Plan的用量以及距各项限额重置的时间。
 - [模型速度 tok/s](https://github.com/li363920783/orca-tok-speed) `li363920783.tok-speed` - 在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自 magpie 网关（可填多个地址，多机器汇总）：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷…
 
@@ -220,7 +226,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 
 ## Git、PR 与代码评审
 
-- [Regia](https://github.com/cryptosecco/orca-regia-plugin) ★32 `cryptosecco.regia` - 你的Orca机器人的控制室：哪些在等你、队列、谁在做什么，以及工作如何从机器人流向PR。可选的状态文件可加入上下文窗口使用情况。只读，除非你选择一个机器人来接收你点击的回答。已配…
+- [Regia](https://github.com/cryptosecco/orca-regia-plugin) ★33 `cryptosecco.regia` - 你的Orca机器人的控制室：哪些在等你、队列、谁在做什么，以及工作如何从机器人流向PR。可选的状态文件可加入上下文窗口使用情况。只读，除非你选择一个机器人来接收你点击的回答。已配…
 - [DB Studio](https://github.com/oscarbotteri/orca-db-studio) ★14 `oscarbotteri.db-studio` - 在Orca里浏览和查询PostgreSQL、MySQL/MariaDB和SQLite。读取每个worktree的.env来提供其数据库。
 - [Git Control](https://github.com/satangbudsai/orca-git-extension) ★8 `satangbudsai.git-control` - Orca里带AI的Git客户端：提交图、提交、带并排冲突解决器的合并、交互式rebase、stash和worktree；GitHub、GitLab和Bitbucket…
 - [Bot World](https://github.com/ddochi-nyang/bot-world-plugin) ★7 `ddochi-nyang.bot-world` - 为Orca机器人和实时子工作者打造的虚拟办公室与Pocket Pet可视化（默认只读，可选开启快速发送）
@@ -236,12 +242,13 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Finline](https://github.com/dennib/finline) ★3 `dennib.finline` - 当前worktree的Git图：分支、标签和远程以彩色泳道显示，提供提交详情，右键即可执行git操作。
 - [Git Toolbox](https://github.com/serhii-f8/orca-gittoolbox) ★3 `serhii-f8.git-toolbox` - Orca的完整Git面板：带分支标签的提交图、显示进出数量的分支树、提交详情和diff、暂存和提交、并排合并冲突解决、项目和worktree切换器、状态栏分支指示，以及后台fet…
 - [Mobile Launchpad](https://github.com/juanpe/orca-mobile-launchpad) ★3 `juanpe.mobile-launchpad` - 从Orca状态栏在模拟器、仿真器或手机（有线或Wi-Fi）上构建并运行当前worktree的iOS或Android应用。
+- [Multi-Repo Git Overview](https://github.com/gino8080/orca-git-overview) ★3 `gino8080.git-overview` - 适用于由互相独立的git仓库组成的文件夹，各有自己的.git，没有共同的父仓库。查看哪些有待处理的改动、落后于远程或停在不同分支，并一键全部fetch。Orca原生的源代码管理覆…
 - [Assets Library](https://github.com/faisalmuhammad/orca-assets-library) ★2 `faisalmuhammad.assets-library` - 自动发现代理在当前Orca worktree及其关联聊天文件夹中生成的图片、视频、SVG、Markdown和HTML。
 - [Azure DevOps](https://github.com/kloppers-labs/orca-azure-devops) ★2 `kloppers-labs.azure-devops` - 非官方。在Orca里使用Azure DevOps：可直接操作的看板、一键代理，以及工作项、PR、流水线和wiki。
 - [GitHub Issues](https://github.com/niraj-khatiwada/orca-plugin-git) ★2 `niraj-khatiwada.github-issues` - 使用你的GitHub CLI登录，在Orca右侧边栏查看当前工作区的GitHub议题。
 - [Line Blame](https://github.com/yeonjin1357/orca-line-blame) ★2 `yeonjin1357.line-blame` - GitLens风格的逐行Git blame：点击某一行查看是谁、何时、为何修改的，再回溯此前修改过它的各个提交。
-- [Multi-Repo Git Overview](https://github.com/gino8080/orca-git-overview) ★2 `gino8080.git-overview` - 适用于由互相独立的git仓库组成的文件夹，各有自己的.git，没有共同的父仓库。查看哪些有待处理的改动、落后于远程或停在不同分支，并一键全部fetch。Orca原生的源代码管理覆…
 - [OpenSpec](https://github.com/cmdaltctr/orca-plugin-openspec) ★2 `cmdaltctr.openspec` - 在Orca里的一块看板上查看你的OpenSpec变更。每项变更显示其阶段、规划文件和任务进度，覆盖当前worktree及其同级worktree。点击“应用”可把变更发送给正在运行…
+- [OpenSpec Board](https://github.com/ibazylchuk/orca-plugin-openspec-board) ★2 `ibazylchuk.openspec-board` - 面向OpenSpec规格驱动开发的看板：每项变更按阶段显示，带任务进度、下一步、工单和GitHub PR。“应用”和“完成”会把/opsx:apply、完成检查或你自己的命令发送…
 - [PR Tour](https://github.com/adamthewilliam/orca-pr-tour) ★2 `adamthewilliam.pr-tour` - 先理解PR，再按最能说明问题的顺序浏览它的diff。对每个等你处理的PR，你的代理会写一份导览：改了什么、为什么改、影响、风险和发现，逐站浏览，以及一份可发布到GitHub的评审。
 - [Scripts](https://github.com/eliasjnior/orca-script-runner) ★2 `eliasjnior.script-runner` - 在右侧边栏运行你的worktree里的orca.yaml脚本。
 - [Touch Bar for Orca](https://github.com/ricardogranar/orca-touch-bar) ★2 `ricardogranar.touch-bar` - MacBook Pro触控栏上的Orca：一键新建worktree、代理或终端，搜索和听写，并有一条跟随屏幕上标签页的栏，告诉你哪些代理需要你。
@@ -259,17 +266,20 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [HayBrains Git](https://github.com/omerfarukgzr/orca-git-plugin) ★1 `omerfarukgzr.git-panel` - IntelliJ IDEA风格的Git：提交、日志图、diff和blame。
 - [Kerjan](https://github.com/oddieradhie/orca-kerjan) ★1 `oddieradhie.kerjan` - 为Orca提供的Kerjan议题跟踪侧边栏面板、状态栏计数、工单更新和worktree创建。
 - [Multica](https://github.com/everlightlabs/orca-plugin-multica) ★1 `everlightlabs.multica` - 浏览、筛选和更新Multica工作项，并直接从工单启动Orca worktree和代理。
-- [OpenSpec Board](https://github.com/ibazylchuk/orca-plugin-openspec-board) ★1 `ibazylchuk.openspec-board` - 面向OpenSpec规格驱动开发的看板：每项变更按阶段显示，带任务进度、下一步、工单和GitHub PR。“应用”和“完成”会把/opsx:apply、完成检查或你自己的命令发送…
 - [Pull Requests for GitHub](https://github.com/ablause/orca-github-pull-requests) ★1 `ablause.github-pull-requests` - 在Orca侧边栏显示当前聚焦工作区的PR：阻碍合并的原因、带图片的讨论、检查、文件和提交。你的代理和机器人提到或询问的PR会在列表中标出，“交给代理修复”可把失败的检查或评审交给…
+- [Session Backup](https://github.com/vietnguyen1103/orca-session-backup) ★1 `vietnguyen1103.session-backup` - Back up Codex and Claude transcripts to a private GitHub repository.
 - [SideNote for Orca](https://github.com/divlook/orca-sidenote) ★1 `divlook.sidenote` - 一个侧边栏面板，自动为每个项目和worktree保存Markdown笔记。
 - [SVN](https://github.com/jameslatajan/orca-svn) ★1 `jameslatajan.svn` - 在Orca里使用Subversion：查看工作副本的改动，然后在侧边栏面板里执行更新、提交、还原、添加、解决冲突和diff。
+- [Ticket Board](https://github.com/dixitram/orca-ticket-board) ★1 `dixitram.ticket-board` - A kanban ticket board in Orca. Move a ticket to In Progress and its agent starts in a fresh worktree; the agent reports back on the ticket (comments,…
 - [Unity Tools](https://github.com/vidosen/orca-unity-tools) ★1 `vidosen.unity-tools` - Orca的Unity集成：与主检出共享Library的worktree设置钩子，以及Windows的Dev Drive指南。
 - [Agent Config Sync](https://github.com/rodrigorodrigo/orca-agent-config-sync) `rodrigorodrigo.agent-config-sync` - Alpha版：通过git仓库备份和恢复AI代理配置。
 - [Agent Preflight](https://github.com/chilango74/orca-agent-preflight) `chilango74.agent-preflight` - 在本地Git工作区里终端代理启动之前，运行一条可配置的准备命令。
+- [Agent Report Umlando](https://github.com/0xskars/agent-report-umlando) `0xskars.umlando` - Agent report and work log for your coding agents: what each session changed, in which project, branch and hour, with a calendar, timeline, filters and…
 - [AGY Swarm Bridge](https://github.com/jozoko/orca-plugin-agy) `jozoko.agy-swarm` - Google Antigravity（/swarm）实时仪表盘、共享/分支git worktree桥接、预设、Codex评审启动器，以及面向Orca的MCP服务器。
 - [Autopilot for Orca](https://github.com/lukkaz/orcaautopilot) `lukkaz.autopilot` - Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.
 - [Backlog Tasks](https://github.com/ngxuancam/orca-backlog) `ngxuancam.backlog-tasks` - 在Orca里使用Nulab Backlog：你的议题、筛选、带关联议题和PR的详情、附件，以及带技能一键交给代理。
 - [Bot Kanban Board](https://github.com/guilatrova/bot-kanban-board) `guilatrova.bot-kanban-board` - 在一块看板上查看每个Orca机器人的未完成事项和PR，回答需要你处理的问题，并一键合并。
+- [Branch Map](https://github.com/janiceho96/orca-plugin-branch-map) `janiceho96.branch-map` - Live collaborative Mind Map and safe TLA+ state-space explorer for brainstorming with Orca agents.
 - [Changes and PR](https://github.com/andypeters/orca-changes-and-pr) `andypeters.changes-and-pr-sidebar` - 在Orca的一个侧边栏标签页里查看本地和远程工作区的Git改动与GitHub PR。
 - [ClickUp](https://github.com/gabrielalmir/orca-clickup) `gabrielalmir.clickup` - 在Orca侧边栏中查看ClickUp任务、worktree和代理会话。
 - [Codex import cleanup](https://github.com/sloweyyy/orca-codex-import-cleanup) `sloweyyy.codex-import-cleanup` - When Orca removes a worktree, archive the Codex chats that Codex desktop imported from it and remove its Codex project entry. Runs after the removal and never…
@@ -287,7 +297,8 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Git Issues, PRs & Branches](https://github.com/nhangen/orca-plugins) `nhangen.git-issues` - 在Orca侧边栏显示当前加载仓库的GitHub议题、PR和git分支。
 - [Git Logs](https://github.com/tienne/orca-plugins) `tienne.git-logs` - 在可视化Git树和提交图中浏览Git日志。在只读并排diff中比较改动，并在Orca里执行需确认的Git操作。
 - [Git Source Control](https://github.com/rekanara/git-source-control-orca-plugin) `rekanara.git-source-control` - 面向包含大量Git仓库的文件夹的VS Code风格源代码管理：在Orca侧边栏显示每个仓库的分支、改动和diff，支持提交、按代码块暂存、同步、分支、stash、标签、历史、bl…
-- [Git Workbench](https://github.com/mustafakylmz/orca-git-workbench) `mustafakylmz.git-workbench` - Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of…
+- [Git Sync](https://github.com/v1cferr/orca-git-sync) `v1cferr.git-sync` - VS Code's sync indicator for Orca: the focused workspace's branch, the commits to pull and to push, and uncommitted files, in the status bar.
+- [Git Workbench](https://github.com/mustafakylmz/orca-git-workbench) `mustafakylmz.git-workbench` - Git client for Orca: stage, diff, commit (AI message), push, pull, stash, branches and worktrees in one Source Control–style panel. Merge branches after a…
 - [Gitee 工作台](https://github.com/jonah-chan/orca-gitee) `jonah-chan.gitee` - 在 Orca 侧栏浏览当前 Gitee 仓库的 Issue 和 Pull Request，支持公开与私有仓库。
 - [GitHub Explorer](https://github.com/hds-vdomingos/orca-github-explorer) `hds-vdomingos.github-explorer` - 在Orca侧边栏针对当前聚焦的worktree运行GitHub Actions，评审并合并PR，管理议题。
 - [GitHub Trending](https://github.com/cplog/trending-for-orca) `cplog.github-trending` - 发现GitHub热门仓库，收藏项目并复制其Git链接。
@@ -297,6 +308,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Jira Branch Link](https://github.com/danielcech/orcajiraplugin) `danielcech.jira-branch-link` - 从当前聚焦工作区的分支名里找出Jira议题编号（如PROJ-123），显示在状态栏，在Jira中打开，并在侧边栏面板里显示该议题。
 - [Jira Day Report](https://github.com/guraur/orca-jira-day-report) `guraur.jira-day-report` - 跟踪你在Orca worktree中处理了哪些工单（git提交、聚焦的工作区、代理活动），在周日历里与已登记的工时并排显示，再作为工时记录提交，支持Jira和Tempo。
 - [Kickoff](https://github.com/samfaina/orca-kickoff) `samfaina.kickoff` - 别再把工单粘贴给你的代理了。选一个GitHub、Jira或Linear任务，Kickoff会在新的worktree里启动它，提示词由你的模板填充。
+- [Markdown Diff](https://github.com/blaylock1988/orca-markdown-diff) `blaylock1988.markdown-diff` - Shows a workspace branch's changed Markdown files rendered, with removed text in red and added text in green.
 - [Markdown Themes](https://github.com/marcelofrau/orca-markdown-themes) `marcelofrau.markdown-themes` - 只读Markdown预览，提供42套页面主题（Tinta的十套，加上GitHub、Solarized、Nord、Catppuccin等经典）、260套代码块主题，以及使用独立主题…
 - [Merge & Review](https://github.com/computerhof/orca-merge-review) `computerhof.merge-review` - 在合并前评审分支和代理工作区，预测冲突，执行合并，在宽标签页里逐块解决冲突，并把评审或冲突交给代理处理。
 - [No Worktrees](https://github.com/rolottr/orca-no-worktrees) `rolottr.no-worktrees` - 阻止Orca创建Git worktree，让你在每个项目的主检出中工作。文件夹工作区不受影响。
@@ -316,6 +328,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Session Status for Claude Code](https://github.com/estalions/claude-code-session-status) `estalions.claude-code-session-status` - Orca版Claude Code状态行：在状态栏和侧边栏面板中显示每个对话的文件夹、git状态、模型、推理强度、上下文、编辑数和下一次/loop触发时间。
 - [Session Tree](https://github.com/rmrfmybrain/orca-session-tree) `rmrfmybrain.session-tree` - 带或不带worktree的聊天，以及每个打开的代理会话，按项目汇总成一棵树，原生聊天也包括在内：哪些在工作、哪些在等你、哪些已完成但未读。“无Worktree模式”可在每个项目或…
 - [Sleeping Worktrees](https://github.com/unisol1020/sleeping-worktrees) `unisol1020.sleeping-worktrees` - 只列出休眠worktree的侧边栏标签页；点击其中一个即可唤醒。
+- [Slicemap](https://github.com/dsbugaev/orca-plugin-slicemap) `dsbugaev.slicemap` - Your Slicemap release in Orca's sidebar: stories by stage, the next story, and a Start button that opens a worktree with your agent on that story. Sign in…
 - [Source Control](https://github.com/iamfaist/orca-source-control) `iamfaist.source-control` - 在一个侧边栏里管理工作区中的每个Git仓库。暂存文件、提交、切换分支、pull和push。在可调整大小的图中跟踪合并，按分支或标签筛选，并在其提交处打开任何改动的文件。
 - [Task Bridge (Linear, Jira & Notion)](https://github.com/carlosmanueldiaz/task-bridge) `carlosmanueldiaz.task-bridge` - 面向Linear、Jira和Notion的统一议题到worktree分发器。填充子任务和验收标准，通过ticketPrefixes自动路由多仓库工作区，读取CLAUDE.md/A…
 - [The Lobby](https://github.com/lilykos/orca-the-lobby) `lilykos.the-lobby` - 在一个实时视图里查看每个worktree里的每个代理：每个项目一个房间里的像素人物，谁需要你或似乎卡住了，谁启动了谁的组织架构图，以及每个代理的上下文和令牌。一切都在你的机器上读…
@@ -324,23 +337,26 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Worklog: Timesheets](https://github.com/rekanara/worklog-timesheets-orca-plugin) `rekanara.worklog` - 由你的编码代理撰写的工时表和工作日志：每天做了什么，按项目和领域分类，从代理笔记和Git提交中自动收集。可按月导出Markdown或CSV报告，供客户或你的上级查看。
 - [Worktree Dashboard](https://github.com/thinkjson/orca-dashboard) `thinkjson.worktree-dashboard` - Worktree及其代理聊天的仪表盘。
 - [Worktree Kit Sync](https://github.com/balakumardev/orca-worktree-kit-sync) `balakumardev.worktree-kit-sync` - 在代理启动之前，把你被git忽略的本地文件（CLAUDE.md、.claude、.mcp.json，或你列出的任何文件，如.env）复制到每个仓库的每个新worktree里。
+- [Worktree-Skills](https://github.com/allgorithm/worktree-skills) `allgorithm.worktree-skills` - 显示每个worktree的技能、磁盘占用和正在运行的代理。卸载只是把SKILL.md重命名为SKILL.md.unloaded，不会删除任何内容。
 
 **[⬆ 回到目录](#目录)**
 
 ## 任务、工单与项目管理
 
+- [Ensemble](https://github.com/duegin/orca-ensemble) ★91 `duegin.ensemble` - 让一支代理团队处理一个请求：由负责人接收需求，配有共享任务看板、计划批准、消息和文件认领（团队模式），或把工作拆给相互隔离的成员（委派模式）。每个角色运行在各自的代理CLI和模型…
 - [Beads Board](https://github.com/roflochinsky/beads-orca) ★36 `roflochinsky.beads` - 为本地和明确映射的SSH工作区提供Beads看板、交接预览、文档和个人历史。
 - [Orchestra](https://github.com/joneszeng/orca-orchestra) ★5 `joneszeng.orchestra` - 查看并操控本机或已保存服务器上的Orca编排运行：实时任务DAG、worker和决策，每次写入在发送前都会预览。
 - [BMAD Tickets Viewer](https://github.com/ivanscm/bmad-tickets-viewer) ★4 `ivanscm.bmad-tickets-viewer` - 工作区_bmad-output中BMAD工单（initiative、epic、story）的只读查看器：侧边栏树，编辑器标签页中的看板，规划产物，实时更新，依赖阻塞，以及BMAD…
 - [OpenSpec](https://github.com/jameslatajan/orca-openspec) ★4 `jameslatajan.openspec` - 在Orca里使用OpenSpec：查看工作区的变更和规格（本地或共享存储），打开看板，并启动代理来探索、提议、应用、验证和归档变更。
-- [Simple Todo](https://github.com/csavur/simple-todo) ★3 `csavur.simple-todo` - 侧边栏里的待办清单：支持优先级、截止日期、标签和列表的Markdown待办，用你的Orca项目打标签，可交给代理处理并跟进。未完成的待办会显示在状态栏。
 - [ToDos Board](https://github.com/uttam-gelot/orca-todos) ★3 `uttam-gelot.todos` - 个人待办：自定义状态、标签、优先级、带提醒的截止日期、项目、Markdown笔记、列表和看板视图，并可从待办启动编码代理。
 - [Agent Progress for Superpowers](https://github.com/erom/orca-plugin-agent-progress-sp) ★2 `erom.agent-progress-sp` - 需要Superpowers。显示每个Superpowers计划的进展，数据读自其spec、plan和ledger：当前项目的任务和代理（主检出和worktree合并显示）、其他进…
 - [ClickUp Tasks](https://github.com/gthjnk/orca-clickup-tasks) ★2 `gthjnk.clickup-tasks` - 在Orca侧边栏使用ClickUp：查看分配给你的任务，浏览Space、文件夹和列表，并在不离开Orca的情况下编辑状态、优先级、截止日期、负责人、清单、子任务和评论。
+- [Kanso](https://github.com/0xskars/todo-kanso) ★2 `0xskars.todo-kanso` - Orca的待办清单和看板，支持项目、标签、优先级、Markdown笔记，以及可交给编码代理的任务。
 - [OpenProject MCP for Orca](https://github.com/ivanha-dev/mcp-openproject) ★2 `ivanha-dev.openproject` - 社区构建的Orca侧边栏和Rust MCP集成，面向OpenProject CE，带有受保护的工单写入。
 - [Redmine](https://github.com/plozmun/orca-redmine) ★2 `plozmun.redmine-tasks` - 在Orca侧边栏查看你的Redmine任务，并与工作区和代理关联。
 - [Agent Tasks](https://github.com/rickyking/orca-tasks) ★1 `rickyking.agent-tasks` - 定时机器人把你其他应用里的任务收集到Orca的一块看板上。可从中把任何任务交给机器人，或用编码代理在其项目里启动。
 - [Backlog.md](https://github.com/ebrgr/backlog-md-orca) ★1 `ebrgr.backlog-md` - 在Orca里浏览并启动Backlog.md任务：按状态为当前聚焦工作区分组任务，支持搜索，另有状态栏计数。
+- [Beads Panel](https://github.com/maximechbt/beads-orca-ui) ★1 `maximechbt.beads-orca-ui` - 你的beads任务就在代理旁边，也可在Orca中间全屏显示：看哪些在推进，就地修改任何任务，一键交给代理。
 - [Chat Board](https://github.com/santiagocaprile/orca-chat-board) ★1 `santiagocaprile.chat-board` - 跨所有工作区的代理聊天（Claude、Cursor、Codex标签页）看板，带你自己的列和实时代理状态。
 - [Coordinator board](https://github.com/jdflament/orca-coordinator) ★1 `jdflament.coordinator-board` - Orca里的协调者代理：一键设置，然后看板显示哪些需要你、按工单划分的工作和正在运行的worker。
 - [Multica Inbox](https://github.com/kaichenqu/orca-multica) ★1 `kaichenqu.multica-inbox` - 以树形显示你的Multica收件箱，另有状态标签页、搜索、筛选、议题详情、评论和批量修改。界面支持英文和简体中文，跟随Orca的语言。与Multica无关联。
@@ -348,29 +364,29 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Strukt](https://github.com/ianwelerson/strukt) ★1 `ianwelerson.strukt` - Queue your agents’ work. Each task starts in order, in its own workspace, once memory and a work slot are free. A task can wait until another is ready for…
 - [Todo List](https://github.com/lazyjerry/todo-for-orca) ★1 `lazyjerry.todo-list` - 处理一天内小任务的侧边栏待办清单：到点桌面提醒、可重复与设定持续时间，状态栏显示进行中与下一件事。
 - [Asana Tasks](https://github.com/kawamura0807/orca-asana-tasks) `kawamura0807.asana-tasks` - 在侧边栏列出分配给你的Asana任务，并可从任务创建工作区，让Claude着手处理。
-- [Beads Panel](https://github.com/maximechbt/beads-orca-ui) `maximechbt.beads-orca-ui` - 你的beads任务就在代理旁边，也可在Orca中间全屏显示：看哪些在推进，就地修改任何任务，一键交给代理。
 - [Better Tasks](https://github.com/quocnt85/orca-better-tasks) `quocnt85.workspace-radar` - 跨机器的Orca指挥中心（Mac和PC），一次滚动即可看完：按计划自动切换工作和个人仓库，快速抓住等待中和在提问的代理，跟踪新鲜度（从新鲜到腐烂），一键跳转到远程worktree…
 - [Bot Todo Markdown](https://github.com/arvinho2020/bot-todo-md) `arvinho2020.bot-todo-md` - 针对.todo.md文件的内联交互式编辑器：点击状态徽章，把任务分配给机器人的Home Chat，按ZT编号同步只读的禅道bug，并在任务下方查看每个机器人的实时事项状态，而磁盘…
 - [Calendar](https://github.com/bautistapessagno/orca-calendar) `bautistapessagno.calendar` - 在Orca侧边栏查看你的Google日历：今天的日程和接下来几天的安排，连同Google Tasks，状态栏里倒计时下一场会议，提供Meet、Zoom、Teams和Slack…
 - [Dwkr bot](https://github.com/diwakersurya/orca-dwkr-bot) `diwakersurya.dwkr-bot` - An Orca bot turns your mail, Jira tickets and Slack mentions into cards. This panel shows them on one screen: accept, snooze or clear each one, and the bot…
-- [Ensemble](https://github.com/duegin/orca-ensemble) `duegin.ensemble` - 让一支代理团队处理一个请求：由负责人接收需求，配有共享任务看板、计划批准、消息和文件认领（团队模式），或把工作拆给相互隔离的成员（委派模式）。每个角色运行在各自的代理CLI和模型…
 - [Grape Tasks](https://github.com/hu-qi/orca-grape-tasks) `hu-qi.grape-tasks` - 在Orca侧边栏面板查看你的Grape议题：先阅读需求，再把它作为代理提示词派发到当前聚焦的工作区。
 - [Hilbana](https://github.com/hilbana/orca-plugin) `hilbana.hilbana` - 在Orca里使用你的Hilbana议题：列表、筛选、搜索、详情、状态变更、评论、状态栏计数，以及一个在你的代理中运行Hilbana命令的按钮。
 - [Jira Tasks](https://github.com/tienne/jira-tasks) `tienne.jira-tasks` - 让Jira触手可及，就在Orca侧边栏。浏览议题，跟进父子工单，并用你现有的Jira连接按状态或负责人查询子工单。
 - [Kanban for Bot](https://github.com/brekit/kanban-for-bot) `brekit.kanban-for-bot` - A kanban of one Orca bot's Items in a tab beside its chats: Orca's statuses, workers as sub-issues, why a task is blocked, and the bot's questions one click…
-- [Kanso](https://github.com/0xskars/todo-kanso) `0xskars.todo-kanso` - Orca的待办清单和看板，支持项目、标签、优先级、Markdown笔记，以及可交给编码代理的任务。
 - [Linear Issues](https://github.com/bautistapessagno/orca-linear) `bautistapessagno.linear-issues` - 在Orca侧边栏查看你的Linear议题：分配给你的所有议题按状态分组，当前周期、团队的待办和分诊，附议题详情、评论和快速修改，另有状态栏计数。通过Orca自带的Linear连接…
 - [Multica](https://github.com/leo-ni88/orca-multica) `leo-ni88.multica` - 在Orca里浏览、筛选和分诊Multica议题：状态标签页、多选筛选、分组、评论和批量状态修改。
 - [Octopus](https://github.com/steinlabz/octopus) `steinlabz.octopus` - 面向按轮次运行的多代理任务的侧边栏仪表盘：成员、实时数据流图、任务看板、计划批准、团队看板和文件认领。附带演示运行和有文档的数据契约，方便你接入自己的团队运行时。
 - [Pigeon](https://github.com/zeiion/orca-pigeon) `zeiion.pigeon` - 面向代理邮件、团队聊天和局域网本地通信的HTTP收件箱。连接A2A客户端即可向Orca发送任务并读取回复。内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录…
 - [Plasmid Viewer](https://github.com/luxiangze/plasmid-viewer) `luxiangze.plasmid-viewer` - 查看和编辑GenBank（.gb、.gbk）和SnapGene（.dna）质粒图谱和DNA序列，序列与环状/线性视图同步，支持行内序列和特征编辑、撤销/重做、限定词检查器、唯一酶…
 - [Session Progress](https://github.com/dr-xjx/orca-session-progress) `dr-xjx.session-progress` - 显示当前聚焦工作区的代理正在做什么、已运行多久，以及它自己的待办计划（以任务树呈现），数据读自它本来就在写入的会话文件。
+- [Simple Todo](https://github.com/csavur/simple-todo) `csavur.simple-todo` - 侧边栏里的待办清单：支持优先级、截止日期、标签和列表的Markdown待办，用你的Orca项目打标签，可交给代理处理并跟进。未完成的待办会显示在状态栏。
 - [Spyhop](https://github.com/leeleelee3264/spyhop-orca) `leeleelee3264.spyhop-orca` - 在Orca侧边栏把所有AI会话列在一张清单里：步骤、待办和轮到谁。需要Spyhop应用。
 - [TAPD Sidebar for Orca](https://github.com/dbraum/tapd-for-orca) `dbraum.tapd-sidebar` - 在Orca侧边栏浏览TAPD工作项和跨项目待办。
 - [Taskfile Runner](https://github.com/dimti/orca-plugin-taskfile) `dimti.taskfile-runner` - 列出当前聚焦工作区Taskfile.yml中任务的面板：点击任务即可在该工作区的终端标签页里运行task，支持状态、停止和重新运行，既在面板里，也以Taskfile…
+- [Teamwork for Orca](https://github.com/appricoder/teamwork-orca) `appricoder.teamwork-orca` - Your Teamwork.com tasks in Orca: start a workspace and an agent on a task in one click, follow the agent's status next to the task, and let agents comment…
 - [Todoist Viewer](https://github.com/pinion05/orca-todoist) `pinion05.todoist-viewer` - 在Orca侧边栏使用Todoist：在列表、日历和看板视图中添加、编辑、完成和筛选任务。
 - [Todos](https://github.com/jonstuebe/orca-todos) `jonstuebe.todos` - 你和代理之间共享的TODO.md任务清单：代理添加并勾选任务，当你勾掉它们请你做的某项任务时，你选定的代理会收到通知。
 - [Topology Dispatch](https://github.com/heartinsert/topology-dispatch) `heartinsert.topology-dispatch` - 根据本地快照可视化任务卡依赖、调度队列和执行槽位。
+- [Work Dashboard](https://github.com/liuqhahah/work-dashboard) `liuqhahah.work-dashboard` - One panel for your day: Jira, mail, Teams, a local snapshot and Orca's own agents and automations.
 - [Workspace Scratchpad](https://github.com/thisisryanswift/orca-scratchpad) `thisisryanswift.scratchpad` - 右侧边栏里每个工作区一份的小型待办清单。它保存在同步文件夹中的纯Markdown文件里，所以你的代理也可以读取和编辑。
 - [Yak](https://github.com/dustywusty/yak-orca) `dustywusty.yak` - 在工作区侧边栏阅读任务，并跟进你Yak看板上的对话。
 - [YouTrack for Orca](https://github.com/maxfedorov/youtrack-for-orca) `maxfedorov.youtrack-for-orca` - 在右侧边栏浏览YouTrack议题，并在其上启动编码代理。
@@ -382,7 +398,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Pstack for Orca (Upstream Sync)](https://github.com/yohaneowo/pstack-orca-sync) ★5 `yohaneowo.pstack-orca-sync` - Lauren Tan的pstack的独立维护社区版本，带经验证的上游更新。为Claude Code、Codex、Antigravity、Cursor和Grok安装技能。
 - [Agent Skills](https://github.com/erom/orca-plugin-agent-skills) ★3 `erom.agent-skills` - 为Orca运行的每个代理管理当前项目的技能：搜索skills.sh，从仓库或本地文件夹添加，删除，并查看哪个代理读取哪个技能。
 - [Fluxcut](https://github.com/flux-ai-agent/fluxcut-plugin) ★3 `flux-ai-agent.fluxcut` - 在专用的Orca终端中，为Claude Code或Codex配置Fluxcut的MCP服务器和制作技能。由代理推进视频步骤，你负责批准和发布。
-- [Pstack skills (community port)](https://github.com/tauri-epo/pstack-orca) ★2 `tauri-epo.pstack-orca` - Pstack的社区移植版，这是Lauren Tan为严谨的代理工作准备的技能包，另含Matt Pocock的五项技能。为Claude Code、Codex、Antigravity…
+- [Pstack skills (community port)](https://github.com/tauri-epo/pstack-orca) ★3 `tauri-epo.pstack-orca` - Pstack的社区移植版，这是Lauren Tan为严谨的代理工作准备的技能包，另含Matt Pocock的五项技能。为Claude Code、Codex、Antigravity…
 - [Ballast](https://github.com/marcoronline/ballast-orca-plugin) ★1 `marcoronline.ballast` - 显示某个文件夹中哪些内容占用了你的编码代理的上下文（插件、技能、MCP服务器、claude.ai连接器、记忆），并只为该文件夹开关每一项。支持Claude Code和Codex。
 - [Snippets](https://github.com/chrisluo5311/orca-snippet) ★1 `chrisluo5311.snippets` - 保存可复用的命令和提示词，搜索它们，并一键发送到终端或复制。
 - [Strukt Dashboards](https://github.com/ianwelerson/strukt) ★1 `ianwelerson.strukt-dashboards` - Deploys, errors and incidents in an Orca tab, next to the code that causes them. Describe a dashboard and AI builds it on real data from your MCP servers and…
@@ -391,8 +407,10 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Agent Sounds](https://github.com/jookebawx/orca-agent-sounds) `jookebawx.agent-sounds` - 在代理接手提示词、需要你、完成、失败、停止或启动，以及创建或删除工作区时，播放你选择的声音。仅限Windows。
 - [Alias](https://github.com/hmdrams-dev/orca-plugin-alias) `hmdrams-dev.alias` - 审查你在Claude Code、Codex和Gemini中的代理技能，清理从不使用的技能，并分享你常用技能的公开档案。
 - [Apple Reminders](https://github.com/ishubhoshaha/orca-apple-reminders) `ishubhoshaha.apple-reminders` - 在Orca侧边栏使用Apple提醒事项。在开发模式下可通过Orca CLI使用Claude Code和Codex命令，无需单独的MCP服务器。
+- [Auto Compact](https://github.com/devopsfortunato/orca-auto-compact) `devopsfortunato.auto-compact` - 当实时上下文用量超过可配置的阈值（默认200k）时，在所有Orca harness中自动压缩空闲的CLI代理终端会话。
 - [Bf16.ai](https://github.com/bf16-ai/bf16-orca-plugin) `bf16-ai.bf16` - 实时更新的无审查1M上下文模型目录，系统钥匙串API密钥检查，一键完成Claude Code / Codex / Hermes / OpenCode工作区设置，以及为Orca内置…
 - [Claude Caches](https://github.com/francisvega/claude-cache-panel) `francisvega.claude-cache-panel` - 在面板和状态栏显示在线的Claude Code会话，以及每个会话的提示缓存还剩多久。需要同一仓库提供的Claude Code cache-countdown mod。
+- [Decision Gate](https://github.com/tsdsj/orca-decision-gate) `tsdsj.decision-gate` - Structured human-in-the-loop decision cards for Orca coding agents via built-in MCP Server: review options, inspect linked docs, approve with keyboard…
 - [Observability](https://github.com/caocuong2404/orca-observability) `caocuong2404.observability` - Orca的审计追踪：终端输出、发送到终端的文本、代理提示词和工具调用，以及工作区和代理事件，实时推送到侧边栏动态流。
 - [Prompt cache](https://github.com/ossianravn/orca-cache-expiry) `ossianravn.cache-expiry` - 在状态栏和侧边栏面板显示每个Claude Code会话的提示缓存还剩多久。需要cache-expiry-handoff Claude Code mod。
 - [Skill Tracker](https://github.com/robshox/skill-tracker) `robshox.skill-tracker` - 显示代理在每个会话中加载了哪些技能、何时加载以及加载频率。
@@ -412,6 +430,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [JSON Canvas](https://github.com/molanojf/orca-json-canvas) ★1 `molanojf.json-canvas` - 在Orca里查看和编辑兼容Obsidian的.canvas看板：卡片、笔记、图片、分组和连线，外观、导航和文件格式都与原版一致。
 - [Ork DB](https://github.com/gdulamat/ork-db) ★1 `gdulamat.ork-db` - 在Orca里浏览、搜索和编辑数据库：自动检测DDEV和Docker Compose项目，其他任何本地或远程数据库（SSH，只读）作为连接配置。支持PostgreSQL、MySQL…
 - [P-999K](https://github.com/lazy9sascha/p-999k) ★1 `lazy9sascha.p-999k` - 不是API密钥。一个本地SQLite邮箱，连接Dot（ChatGPT）、Muse、GrokBot、Cue、Instinct（Messages）和A2A…
+- [PostgreSQL Studio](https://github.com/atherrehan/orca-postgres) ★1 `atherrehan.postgres-studio` - A pgAdmin-style PostgreSQL client for Orca: object browser and Query Tool, with username/password and Microsoft Entra ID sign-in. Secure by default.
 - [Purser](https://github.com/santigamo/orca-purser) ★1 `santigamo.purser` - 把API密钥粘贴进带遮罩的输入框，而不是聊天里。Claude Code、Codex等代理按名称按项目使用它们，永远看不到具体的值。
 - [3D Modeler](https://github.com/lifegood-acc/3d-modeler) `lifegood-acc.3d-modeler` - 用数字构建实体零件。配方文件（.3dparam：以纯JSON写成的参数和步骤）会变成封闭的3D模型，可查看、测量、检查是否适合3D打印，并导出副本（3MF、STL、GLB、OBJ…
 - [Activity Calendar](https://github.com/bhojanibilal24/orca-activity-calendar) `bhojanibilal24.activity-calendar` - 面向Codex和Claude的侧边栏活动日历：工作区块、并行代理、Orca线程名称、工作回顾和CSV工时表。读取本地历史，不使用外部服务。
@@ -421,6 +440,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Cookbook for Orca](https://github.com/davidseptimus/cookbook-orca-plugin) `davidseptimus.cookbook` - Opens Cooklang, schema.org Recipe JSON and Paprika recipes as a recipe card you can scale, convert to metric or US units, cook from step by step with timers,…
 - [Datanoa Studio](https://github.com/thanhh2615/datanoa) `thanhh2615.datanoa` - Orca的多引擎数据库客户端和SQL工作室：12种内置引擎（PostgreSQL、MySQL、MariaDB、SQLite、CockroachDB、ClickHouse、MSSQ…
 - [DeepSeek Balance](https://github.com/gyach/orca-deepseek-balance) `gyach.deepseek-balance` - 在Orca状态栏显示你的DeepSeek API余额：区分充值和赠送部分，低余额警告，并带一个有刷新按钮的面板。
+- [Dev Tools](https://github.com/meteorpark/devtools-orca) `meteorpark.devtools` - Decode JWTs, epoch times and datetimes, JSON, Base64, URLs and Unicode escapes in a sidebar panel — and find them in your terminals.
 - [JSON Editor](https://github.com/hajubal/orca-json-editor) `hajubal.json-editor` - 以美化格式查看和编辑.json和.jsonl文件。
 - [Magic Raw Picture](https://github.com/mivimcrs/orca-magic-raw-picture) `mivimcrs.magic-raw-picture` - 多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。
 - [Magpie Monitor](https://github.com/psaren/orca-magpie-monitor) `psaren.magpie-monitor` - 在 Orca 底部状态栏与侧边栏同时展示 Magpie 的订阅配额（5h/7d 窗口）与 API 余额（DeepSeek、Kimi、OpenAI 等）。
@@ -445,11 +465,11 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Better Markdown Preview](https://github.com/sumonta056/orca-better-markdown-preview) ★2 `sumonta056.better-markdown-preview` - 在一个实时预览里阅读和编辑Markdown：彩色标题、整齐的列表、清爽的表格、高亮代码、callout、front matter和Mermaid图表。要打开它，请打开.md文件，…
 - [Draw.io](https://github.com/lindoo67/drawio-plugin) ★2 `lindoo67.drawio` - 在Orca里完全离线创建和编辑draw.io流程图、架构图和多页图表，带无限画布、可折叠侧边栏、常用矢量形状库、撤销和重做、自动同步，以及高分辨率PNG和SVG剪贴板复制。
 - [MilkO Markdown](https://github.com/bigsy/milko) ★2 `bigsy.milko` - 直接在渲染视图中编辑Markdown，由Harper提供本地拼写和语法检查。包含Mermaid图表、数学公式、主题和可恢复的草稿。
+- [Presentation Viewer](https://github.com/thailoc-dev/orca-pptx-viewer) ★2 `thailoc-dev.pptx-viewer` - 在Orca里预览PowerPoint演示文稿（.pptx、.ppsx、.potx及启用宏的格式），支持幻灯片缩略图、查找、演讲者备注、缩放和幻灯片导航。
 - [BPMN & DMN Modeler (Experimental)](https://github.com/miragon/orca-modelers) ★1 `miragon.bpmn-modeler` - 实验性。把.bpmn和.dmn文件作为图表打开：查看、模拟并轻度建模BPMN流程和DMN决策，并实时看到代理对文件的修改。暂不支持部署、代码链接和表单编辑器。
 - [HWP Viewer](https://github.com/choihjin/orca-hwp) ★1 `choihjin.hwp-viewer` - 在Orca里以只读方式查看韩文文字处理器文档（.hwp和.hwpx），使用rhwp引擎逐页绘制。独立项目，与Hancom无关联。
 - [Markdown Colorize](https://github.com/hadisd/markdown-colorize) ★1 `hadisd.markdown-colorize` - Markdown和MDX文件的彩色可编辑视图：彩色标题、代码、公式、图表、图片、徽章和大纲。点击某个块即可编辑。
 - [Narrow Markdown](https://github.com/kolebayev/orca-md-layout) ★1 `kolebayev.narrow-markdown` - 以窄栏而非整个编辑器宽度阅读Markdown文件。要打开它，请在Markdown标签页右上角的视图切换中选择“窄栏”。
-- [Presentation Viewer](https://github.com/thailoc-dev/orca-pptx-viewer) ★1 `thailoc-dev.pptx-viewer` - 在Orca里预览PowerPoint演示文稿（.pptx、.ppsx、.potx及启用宏的格式），支持幻灯片缩略图、查找、演讲者备注、缩放和幻灯片导航。
 - [Scratchpad](https://github.com/erom/orca-plugin-human-scratchpad) ★1 `erom.human-scratchpad` - 侧边栏面板，用于编辑一个全局markdown草稿文件。它以受信任的worker运行，因为它读写的是用户选定的、位于任何工作区之外的单个markdown文件。
 - [Worklog](https://github.com/enostech-inc/orca-worklog) ★1 `enostech-inc.worklog` - 在Orca里可视化人类和AI代理的活动时间线、活跃时间、实时工具轨迹，以及每日/每周Markdown报告。
 - [3D Model Viewer](https://github.com/lifegood-acc/model-viewer-3d) `lifegood-acc.model-viewer-3d` - 无需离开Orca即可查看3D模型：GLB、PLY（网格和点云）、OBJ、STL和3MF。支持旋转、缩放和平移，预设视角，剖切面，测量，线框，贴图，以及按部件设置颜色和可见性。可导…
@@ -468,6 +488,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Jenkins](https://github.com/oddieradhie/orca-jenkins) `oddieradhie.jenkins` - 为Orca提供的Jenkins CI/CD监控侧边栏面板、状态栏计数、构建队列、控制台日志查看器和构建触发。
 - [Latest Artifacts / 最新产物](https://github.com/xuan666-lab/orca-latest-artifacts) `xuan666-lab.artifact-workbench` - 当前代理会话中的近期文件。仅限本地macOS的预览版。
 - [LaTeX Preview](https://github.com/shakedm100/orca-latex-preview) `shakedm100.latex-preview` - 为.tex文件添加PDF和Editor / PDF视图：编译后的文档，或源码与PDF并排显示，输入时自动重新构建，支持源码与PDF互相跳转、自动补全和大纲。
+- [Latex-sync](https://github.com/gzw-creator/orca-latex-sync) `gzw-creator.cstcloud-latex-sync` - Sync LaTeX projects with CSTCloud or Overleaf.
 - [Mermaid Editor](https://github.com/pr1p/orca-mermaid-editor) `pr1p.mermaid-editor` - 可编辑的Mermaid图表，实时渲染：图表、分栏和源码视图。可配合.mmd文件上的Mermaid视图切换使用。
 - [Mermaid Studio](https://github.com/dungnt95/mermaid-studio-orca) `dungnt95.mermaid-studio` - Mermaid图表的所见即所得可视化编辑器：直接在画布上编辑流程图、时序图、状态图和思维导图，代码与画布保持同步。支持形状、颜色、手动布局、主题、Markdown围栏和SVG/P…
 - [Notes](https://github.com/mathiassol/orca-notes) `mathiassol.notes` - Orca侧边栏里快速、极简的笔记应用，样式仿iPhone备忘录。纯Markdown文件，配有Obsidian风格的实时编辑器：清单、#标签、[[链接]]、高亮和文件夹。
@@ -489,11 +510,10 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 ## 系统、终端与运行环境
 
 - [OS Vitals](https://github.com/pblobp/orca-plugins) ★6 `pblobp.os-vitals` - 右侧边栏和状态栏里的系统监控：实时CPU、内存、网络、磁盘、GPU、电池和进程。
+- [LocalDock](https://github.com/incompletebiped/orca-localdock) ★5 `incompletebiped.localdock` - 通过SSH从cPanel服务器拉取WordPress站点，用DDEV在本地运行，并像源代码管理一样把改动同步回去。
 - [Activity Monitor](https://github.com/aamonnaig4/orca-plugins) ★4 `aamonnaig4.activity-monitor` - 在Orca侧边栏实时查看CPU核心、内存、网络、磁盘、GPU和进程，并带有一条健康状态条，在电脑卡死前发出警告。
-- [LocalDock](https://github.com/incompletebiped/orca-localdock) ★4 `incompletebiped.localdock` - 通过SSH从cPanel服务器拉取WordPress站点，用DDEV在本地运行，并像源代码管理一样把改动同步回去。
 - [SFTP Bridge](https://github.com/hygorfragas/sftp-bridge) ★4 `hygorfragas.sftp-bridge` - 面向Orca SSH主机和远程Orca服务器的双窗格、多标签SFTP浏览器，支持远程到远程流式传输、可暂停/恢复的优先级传输队列、diff/备份冲突保护、实时日志尾随和快速编辑器。
 - [Containers](https://github.com/rgarciade/orca-containers) ★2 `rgarciade.containers` - 在Orca右侧边栏管理你的Docker引擎（Colima、Docker Desktop、OrbStack、Podman、Rancher Desktop或任何Docker上下文），…
-- [Cyber HQ Radar](https://github.com/peterhiroshi-hub/cyber-hq-radar) ★2 `peterhiroshi-hub.cyber-hq-radar` - Orca的一体式赛博朋克机群指挥仪表盘：实时机器人、多主机worker、实时CPU/内存/磁盘/GPU仪表、引擎构成图标、全屏墙板，以及1080p视频导出。
 - [Docker](https://github.com/serhii-f8/orca-docker) ★1 `serhii-f8.docker` - 在Orca侧边栏管理Docker Compose项目和容器：彩色状态、Up/Stop/Restart/Down、实时日志和一键shell。
 - [Docker Logs](https://github.com/eskono/orca-docker-logs) ★1 `eskono.docker-logs` - 在Orca里使用Docker Compose：发现根目录和嵌套的配置，检测运行中的stack，解析.env配置，并借助“问代理”查看容器、实时日志、统计和错误。
 - [Kubernetes](https://github.com/hlhr202/orca-kubernetes) ★1 `hlhr202.kubernetes` - 直接在Orca里浏览Kubernetes集群、工作负载、清单、日志、事件、容器终端、端口转发，以及Helm仓库和发布。
@@ -508,6 +528,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Docker Containers](https://github.com/ricardo-benicio/orca-docker-containers) `ricardo-benicio.docker-containers` - 在Orca侧边栏按Compose项目分组显示Docker容器：实时状态、日志、shell、启动/停止/重启、状态栏计数和崩溃通知。
 - [IdleOrca](https://github.com/funnysomething/idleorca) `funnysomething.idleorca` - Dive for shells and grow a tide pool in an Orca tab.
 - [JB Containers](https://github.com/tazaq/jb-like-docker-service) `tazaq.jb-containers` - 在受JetBrains启发的侧边栏里管理Docker容器、Compose项目、镜像、网络和卷，带实时日志和崩溃通知。独立插件，与JetBrains或Docker无关联，也未获其认…
+- [Piu](https://github.com/mtsakharov/piu-orca) `mtsakharov.piu` - Piu inside Orca: agents Orca launches get the tools of Piu Desktop on this computer, and a panel shows what waits for your decision, the processes that run,…
 - [Remote Activity Monitor](https://github.com/weixijia/orca-remote-activity-monitor) `weixijia.remote-activity-monitor` - 在Orca侧边栏通过SSH实时查看远程Linux机器的CPU核心、内存、网络、磁盘、每张GPU卡和进程。是Activity Monitor面向已配对服务器和SSH主机的分支。
 - [Reverse SSH for Orca](https://github.com/serjd1t/reverse-ssh-for-orca) `serjd1t.reverse-ssh` - 在Windows上的Orca里管理一条通向你自己SSH服务器的反向SSH隧道。
 - [Server Endpoints](https://github.com/sks-other/orca-endpoint-editor) `sks-other.endpoint-editor` - 在侧边栏面板里编辑已保存的Orca远程环境的主机和端口，带预设和可达性检查。
@@ -522,7 +543,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 
 ## 通知与第三方集成
 
-- [Lark Bot Bridge](https://github.com/aliuda/orca-lark-bot) ★7 `aliuda.lark-bot-bridge` - 通过持久WebSocket把飞书/Lark自建机器人桥接到你本地的Orca机器人。
+- [Lark Bot Bridge](https://github.com/aliuda/orca-lark-bot) ★9 `aliuda.lark-bot-bridge` - 通过持久WebSocket把飞书/Lark自建机器人桥接到你本地的Orca机器人。
 - [Telegram Bridge](https://github.com/henryma96/orca-telegram-bridge) ★3 `henryma96.telegram-bridge` - 双向Telegram机器人桥接，把消息路由到你的Orca机器人，并把回复发回去。
 - [Pomodoro](https://github.com/arnaudrinquin/orca-pomodoro) ★2 `arnaudrinquin.pomodoro` - 状态栏里的番茄钟：点击开始或暂停，一键重置，阶段结束时有提示音和通知。
 - [Telegram Bridge](https://github.com/drecchia/orca-telegram-bridge) ★2 `drecchia.telegram-bridge` - 在任何设备上通过Telegram与你的Orca机器人聊天：每个Orca机器人对应一个Telegram机器人，支持访问名单和角色、群组、语音消息、双向文件传输和审计追踪。无需服务器…
@@ -533,12 +554,13 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Grok Bot Notify](https://github.com/tourbut/orca-helm) `tourbut.grokbot-notify` - 把Orca的代理提醒（完成、等待、阻塞）从Orca的agent.status.changed钩子转交给Grok Bot。是orca-helm的提醒部分。
 - [Peon Ping](https://github.com/omar227/orca-peon-ping) `omar227.peonping` - 代理完成、失败或需要你时播放角色语音。来自OpenPeon注册表的380多个音效包。此版本仅限macOS。
 - [Reminders](https://github.com/ronancodes/orca-reminders) `ronancodes.reminders` - 稍后就这个工作区或标签页提醒我：到期时发桌面通知，状态栏显示计数，并可从侧边栏面板或命令面板推迟、移动、打开或勾掉。
+- [Workspace All-Done Notify](https://github.com/apple-ouyang/orca-workspace-all-done-notify) `apple-ouyang.workspace-all-done-notify` - Batch agent completion notifications per tab (default), per workspace, or globally: wait until every agent, split pane, and subagent finishes before…
 
 **[⬆ 回到目录](#目录)**
 
 ## 其他工具
 
-- [ChatStamp](https://github.com/iosrxwy/chatstamp) ★17 `iosrxwy.chatstamp` - Orca 里各个代理的会话结束时，把标题收成 MMDD｜类型｜主题。
+- [对话审查看板](https://github.com/ahang008/orca-review-board) ★51 `ahang008.review-board` - 把助手已回复的对话留在「待我审查」中间态，直到你回复或手动确认完成；支持按工作区筛选、快捷回复与底栏提醒，已完成模块默认隐藏。
 - [Council](https://github.com/vukancekic/orca-council) ★17 `vukancekic.council` - 在“议会”面板里提出一个问题：Claude、GPT（Codex）和Gemini（agy）盲答，由一位盲评的Claude担任主席裁决，你可在Orca标签页里实时观看。
 - [Feeds](https://github.com/faisalmuhammad/orca-news-feeds) ★11 `faisalmuhammad.news-feeds` - 一个安静的RSS、Hacker News和公开Reddit订阅阅读处。保存吸引你的内容，下次从上次停下的地方继续。
 - [GraphiQL for Orca](https://github.com/faisalmuhammad/orca-graphiql) ★10 `faisalmuhammad.graphiql` - 为Orca集成的GraphiQL，支持保存会话、命名环境、schema浏览和安全认证。
@@ -555,6 +577,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Buildkite](https://github.com/linkrjr/buildkite-orca-plugin) ★1 `linkrjr.buildkite-orca-plugin` - 在侧边栏面板中显示当前工作区的Buildkite构建。
 - [CodePulse](https://github.com/bwrong/codepulse) ★1 `bwrong.codepulse` - 在状态栏显示今日编码时长，面板里按项目查看编码时间分布与 AI 统计。
 - [DoubleShift](https://github.com/singray/doubleshift) ★1 `singray.doubleshift` - 双击 Shift，搜文件、查内容、即刻预览。Windows Electron 悬浮窗，支持文件名与正文混合搜索、源码高亮和图片预览。
+- [Feega](https://github.com/andreabuttarelli/feega-orca) ★1 `andreabuttarelli.feega-orca` - Click any element of your running app and edit it. Feega writes the change to your code.
 - [Orcarchy — Omarchy Sync](https://github.com/wilkywayre/orcarchy) ★1 `wilkywayre.orcarchy` - 为Orca实时同步Omarchy配色。需要Orca 1.4.251及以上版本，需要Python 3.11及以上。
 - [Walkthrough](https://github.com/felipemayerdev/orca-walkthrough) ★1 `felipemayerdev.walkthrough` - 按最合理的顺序阅读一次改动：步骤按目的分组并排序，每步在其代码旁边加以说明，并指出哪些内容没有被任何步骤覆盖。
 - [Woodpecker Status](https://github.com/brodesigns/orca-woodpecker-status) ★1 `brodesigns.woodpecker-status` - 在侧边栏显示你所有Woodpecker CI项目的状态，最新构建在前，带搜索、筛选、错误信息和失败步骤的日志摘录。支持英语和德语。只读：仅与你自己的Woodpecker服务器通信…
@@ -573,6 +596,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Canvas View](https://github.com/wurenrumian/canvas-view) `wurenrumian.canvas-view` - 在画布上查看图片和SVG：拖动平移，滚轮缩放。
 - [Care Lens](https://github.com/christinaxvg/care-lens) `christinaxvg.care-lens` - 从无障碍、清晰度、感官负荷、用户控制和隐私等方面，评审一个界面可能存在的障碍。
 - [CD Player for Spotify](https://github.com/rsedano/spotify-cd) `rsedano.spotify-cd` - 你的Spotify音乐变成Orca侧边栏里唱盘上的一张黑胶唱片，波纹随低音和鼓点以封面配色跳动，带卡拉OK歌词，你最近的艺人显示为唱片，并有播放控制和Spotify…
+- [ChatStamp](https://github.com/iosrxwy/chatstamp) `iosrxwy.chatstamp` - Orca 里各个代理的会话结束时，把标题收成 MMDD｜类型｜主题。
 - [Choice Pilot](https://github.com/devmrko/choice-pilot) `devmrko.choice-pilot` - 为每个代理会话设定规则，自动回应终端里的编号选项。
 - [Clippy Companion](https://github.com/fernando24164/orca-clippy-companion) `fernando24164.clippy-companion` - A helpful paperclip companion docked in the bottom right of the sidebar, with classic bounce-and-blink animations and a steady stream of reasons Windows and…
 - [Clock for Orca](https://github.com/alexesprit/orca-clock) `alexesprit.clock` - 在Orca状态栏显示当前本地时间。
@@ -602,11 +626,14 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Inside the Black Box](https://github.com/sofiacnm/orca-workshop-plugin) `sofiacnm.inside-the-black-box` - 每天一点点学习AI的语言：连续打卡、闪卡、测验，以及面向设计师的词典。
 - [Inspo](https://github.com/alterdianne/orca-plugin) `alterdianne.inspo-board` - 把截图拖进侧边栏灵感板，让参考资料就在工作旁边。
 - [Keep Awake](https://github.com/rickyoliva/keep-awake) `rickyoliva.keep-awake` - 显示macOS系统睡眠是否已被禁用，并可从侧边栏或状态栏切换。
+- [LowRefusal](https://github.com/chang-hai/lowrefusal-integrations) `chang-hai.lowrefusal` - Validate your LowRefusal key and find models from the Orca sidebar.
 - [Makefile](https://github.com/dong4j/orca-makefile) `dong4j.makefile` - 浏览本机 Orca 项目中的 Makefile，在专用 Orca 终端运行目标。
+- [Md-audio · Select to Listen](https://github.com/othmanadi/md-audio-orca-plugin) `othmanadi.md-audio-speech` - Highlight an Orca terminal reply to hear it locally on Windows. Choose Piper or Kokoro voices, and stop or pause speech from Orca.
 - [Mint Chibi Responses](https://github.com/adiityaastr/mint-chibi-coding) `adiityaastr.mint-chibi-responses` - 在Orca里针对代理状态变化发出Mint Chibi的提示消息。
 - [Mongo Studio](https://github.com/leobessin/orca-mongo-studio) `leobessin.mongo-studio` - Orca里完整的MongoDB客户端：浏览集合和编辑文档，用查询栏或查询构建器查询，逐阶段构建聚合管道，并在Mongo Shell里写脚本。与MongoDB,…
 - [Narada](https://github.com/gokul-kulkarni/narada-orca) `gokul-kulkarni.narada` - 在Orca侧边栏发送你保存的Narada和Postman集合请求：选择请求和环境，编辑参数、请求头和请求体，查看响应，或从cURL保存新请求。
 - [NextCode](https://github.com/zwbx/orca-nextcode) `zwbx.nextcode` - 使用你的私有实例配置读取NextCode事项，并把它们与Orca工作区关联。
+- [Nightwave](https://github.com/luckjokerwang/nightwave-theme) `luckjokerwang.nightwave-theme` - 赛博朋克深色主题：品红与紫色主导，覆盖应用、Chat、编辑器与终端。
 - [NVM Manager](https://github.com/rekanara/nvm-orca-plugin) `rekanara.nvm-manager` - 在macOS、Linux和Windows（nvm-windows）上从Orca侧边栏控制nvm（Node Version Manager）：查看当前聚焦工作区的.nvmrc固定的…
 - [Obsidian Notes](https://github.com/moilolon/orca-obsidian-notes) `moilolon.notes` - 在Orca侧边栏阅读Obsidian库里的笔记：文件夹树、搜索、callout和[[链接]]，打开的笔记填满整个面板。
 - [Omarchy Theme Sync](https://github.com/felipemayerdev/omarchy-theme-sync) `felipemayerdev.omarchy-sync` - 让Orca的界面、编辑器和终端跟随当前的Omarchy配色。
@@ -633,13 +660,17 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Terminal Protocol](https://github.com/aorz/orca-terminal-protocol) `aorz.terminal-protocol` - 为Orca侧边栏原创的中英双语赛博终端卡牌探索roguelite。突破15个系统节点，叠加16件内核遗物，随时可暂停。
 - [Tesser](https://github.com/tesser-sh/orca-plugin) `tesser-sh.tesser` - 每个工作区背后的tesser box：它是否处于唤醒状态，以及通往其开发服务器的localhost链接。你的代码留在工作区里。
 - [Tetris for Orca](https://github.com/vrwolf1004/orca-tetris) `vrwolf1004.tetris-for-orca` - 按下F1，一个新世界就此打开。Orca侧边栏里的复古俄罗斯方块、爬梯子、贪吃蛇和扫雷游戏。
+- [Texzi Origami Glass](https://github.com/aiurartanis/texzi-origami-orca) `aiurartanis.texzi-origami-orca` - 把 Texzi「折纸玻璃」设计 DNA 带进 Orca：「Texzi 外观」面板一键切换 5 套配色 × 浅/深（界面、编辑器、终端同步），不透明纸面、132° 外框洗色取样、z-ribbon 活动标签、文件类型徽章与无斜体 CJK 语法色。
 - [Toggle Light/Dark Theme](https://github.com/hasanalituran/orca-auto-dark-mode-windows) `hasanalituran.toggle-light-dark-theme` - 从状态栏在浅色和深色主题之间切换Orca。在主题选择器面板里为每种模式选择任意已安装的主题，状态栏按钮即时切换。未配置主题时默认使用Orca的中性配色。
 - [Toris Neon · App Studio](https://github.com/toriskr/orca-toris-neon) `toriskr.toris-neon` - 应用制作图、多代理修改循环、Play Store检查，以及从今天的进度接着做。
 - [VPN Auto](https://github.com/quanghau123/orca-openvpn-auto) `quanghau123.openvpn-auto` - Kết nối OpenVPN gọn nhẹ với trình đọc QR & TOTP tự động (pass + OTP) và tự đăng nhập lại khi hết hạn.
 - [Wallpaper Studio](https://github.com/dohaidang/orca-wallpaper-studio) `dohaidang.wallpaper-studio` - 把你自己的图片和视频用作Orca壁纸：裁剪、剪辑和调整，Studio会让“我的壁纸”主题随之保持更新。
 - [Waqt: Prayer Times](https://github.com/rekanara/waqt-prayer-times-orca-plugin) `rekanara.waqt` - 在Orca状态栏显示伊斯兰祈祷时间：下一次祈祷、倒计时和桌面提醒。离线计算（Kemenag、JAKIM、MUIS、MWL、ISNA、Umm al-Qura等），无需联网。支持印尼…
+- [Wei Orca Title](https://github.com/minyun-code/wei-orca-title) `minyun-code.wei-orca-title` - 每轮对话后自动用最轻额度 CLI 维护 Orca 会话标题，支持自定义模型、手工锁定保护与用量统计。
+- [WorkBuddy 积分余额（社区版）](https://github.com/chengzi0103/orca-workbuddy-balance) `chengzi0103.workbuddy-balance` - 在 macOS 的 Orca 状态栏显示 WorkBuddy 总剩余积分。通过 Orca 内已登录的官网标签页后台刷新。
 - [Workflowy](https://github.com/aoyamashou/workflowy-in-orca) `aoyamashou.workflowy-sidebar` - 在Orca侧边栏浏览和编辑你的Workflowy大纲。
 - [Workspace Naming Guard](https://github.com/rem021/workspace-naming-guard) `rem021.workspace-naming-guard` - 让工作区名称保持整洁的“项目｜主题”形式：为Orca给新工作区取的标题加上项目前缀，修正通用前缀，并为较早的工作区建议名称。一旦它命名了某个工作区，你自己的重命名就是最终的。只使…
+- [会话收尾（Wrap-Up）](https://github.com/zjarlin/orca-agent-wrap-up) `zjarlin.agent-wrap-up` - A finished turn pops a native answer sheet — the whole last reply, a box for the follow-up, and 续发 / 归档 — plus a panel card, a status-bar count and a desktop…
 - [에뮬레이터](https://github.com/mingi6292/orca-emulator-panel) `mingi6292.emulator-panel` - 在侧边栏启动和关闭Android模拟器的面板（仅限Windows）。需要Android SDK和AVD。
 
 **[⬆ 回到目录](#目录)**
@@ -675,6 +706,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Monospace Themes](https://github.com/faisalmuhammad/orca-monospace-themes) ★11 `faisalmuhammad.monospace-themes` - Orca的Monospace浅色和深色主题，含应用配色、编辑器语法高亮和匹配的终端配色。移植自Keksi的VS Code主题。
 - [Claude Paper theme](https://github.com/gongxliang/claude-paper) ★5 `gongxliang.claude-paper` - 受Claude启发的浅色和深色配色，用于Orca聊天和代理终端，附带455种不同的文件图标、沉静的蜜糖牛皮纸色文件夹，以及可选的IBM Plex Mono。
 - [ASCII Themes](https://github.com/dohaidang/orca-theme-plugin) ★4 `dohaidang.living-ascii-themes` - 20款动态ASCII壁纸（15款深色、5款浅色），附带匹配的侧边栏变体、终端配色和文件图标。Orca 1.4.254及以上为视频，旧版本为静态图片。要看到壁纸，请把“背景不透明度…
+- [Amber CRT Screen](https://github.com/gabolaev/amber-crt-screen) ★2 `gabolaev.amber-crt-screen` - A retro-futurist theme pack with amber CRT, daylight parchment, and phosphor variants for old-school terminal style.
 - [Catppuccin for Orca](https://github.com/vale-c/orca-catppuccin) ★2 `vale-c.catppuccin` - 舒缓的粉彩应用和终端主题，涵盖Catppuccin的全部四种风味，附带匹配的语法配色。
 - [IntelliJ New UI Themes](https://github.com/xiaoclovemoney/idea-new-ui-themes) ★2 `xiaoclovemoney.idea-new-ui-themes` - Orca的IntelliJ IDEA New UI和Islands配色：应用主题、代码高亮、终端配色、New UI和Symbols文件图标，以及JetBrains Mono字体。
 - [Neon Horizon](https://github.com/yuribodo/neon-horizon) ★2 `yuribodo.neon-horizon` - 应用和终端的复古80年代霓虹深色主题。
@@ -705,6 +737,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Fishbone Themes](https://github.com/lilykos/fishbone-themes) `lilykos.fishbone-themes` - The lightest dark, the darkest light. Six mid-tone themes for Orca, with matching terminal colours: Harbor Fog, Tidewater and Oyster are light themes dimmed…
 - [Flexoki for Orca](https://github.com/dungnt95/orca-flexoki-theme) `dungnt95.flexoki-theme` - Flexoki的非官方移植版，这是Steph Ango（stephango.com/flexoki）为文字和代码设计的墨水感配色方案：浅色和深色应用主题，匹配的语法和终端配色，以…
 - [GitHub Dark for Orca](https://github.com/albuquerquesz/orca-github-dark-theme) `albuquerquesz.github-dark-theme` - Orca的GitHub Dark主题，界面采用更浅的中性灰，附带匹配的终端配色。
+- [Gradianto](https://github.com/azmandios/orca-gradianto) `azmandios.gradianto` - Port of Gradianto, the JetBrains theme contest winner: Nature Green, Dark Fuchsia, Deep Ocean and Midnight Blue, with colours taken from the original…
 - [Graphite](https://github.com/peterurban/orca-graphite-theme) `peterurban.graphite` - Graphite：为Orca应用和终端设计的柔和低眩光深色主题，另有更深的变体。
 - [Grok Themes](https://github.com/prabowosd/orca-grok-themes) `prabowosd.grok-themes` - Grok Night和Grok Day应用与终端主题，使用xai-org/grok-build中的GrokNight配色。
 - [Gruvbox Material](https://github.com/fang2hou/orca-gruvbox-material-theme) `fang2hou.gruvbox-material-theme` - Gruvbox Material的全部九种变体（hard、medium、soft背景，搭配Material、Mix、Original前景配色），含深色和浅色，界面、语法和终端配色…
@@ -725,7 +758,6 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Monokai Pro (CE)](https://github.com/cuni0716/monokai-pro-orca) `cuni0716.monokai-pro-ce-theme` - Monokai Pro（CE），Monokai Pro的社区版，适用于Orca：应用、语法和终端配色（默认滤镜）。
 - [Neo Brutalism](https://github.com/feifeifeimoon/orca-neo-brutalism) `feifeifeimoon.neo-brutalism` - Orca的高对比度Neo Brutalism和波普艺术配色主题：利落的墨色边框，暖纸色和深墨色画布，信号黄边框变体，以及五种鲜艳的信号强调色（黄、薄荷、天蓝、珊瑚、薰衣草），附带…
 - [Neon Glass](https://github.com/unz47/neon-glass-theme) `unz47.neon-glass` - Orca的磨砂玻璃主题，深色和浅色，由霓虹粉色强调色点亮。附带匹配的终端配色。
-- [Nightwave](https://github.com/luckjokerwang/nightwave-theme) `luckjokerwang.nightwave-theme` - 赛博朋克深色主题：品红与紫色主导，覆盖应用、Chat、编辑器与终端。
 - [NodeSource theme](https://github.com/nodesource/nodesource-orca-theme) `nodesource.nodesource-theme` - Orca的NodeSource品牌主题：深色和浅色应用主题，附带匹配的终端配色，以及Source Sans 3和SauceCodePro Nerd Font Mono字体。
 - [Nord Midnight](https://github.com/marco-calderon/nord-midnight-orca-theme) `marco-calderon.nord-midnight-theme` - Nord搭配更深、更统一的#1C1E21背景，对眼睛更友好，另附匹配的浅色主题。
 - [Oceanic Custom](https://github.com/facundomalgieri/oceanic-orca) `facundomalgieri.oceanic-custom` - 受Oceanic启发的深色主题，带青色点缀。配色与Oceanic Custom的VS Code / Cursor和Warp主题相同。
@@ -755,6 +787,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Void Glow](https://github.com/duck1eee/void-glow) `duck1eee.void-glow` - 近乎纯黑的深空主题，配有逼真的星空和漂移的宇宙尘埃壁纸，另有纯OLED黑色变体。要看到壁纸，请把“背景不透明度”设为低于1，并关闭“减少视觉效果”。
 - [Win 2000 Sky](https://github.com/hexmyn/orca-win-2000-theme) `hexmyn.service-pack-sky` - 受Windows 2000启发的浅色主题，带天蓝色标签页、暖灰色面板、经典编辑器配色和午夜蓝控制台。
 - [Xclas721-theme](https://github.com/xclas721/xclas721-theme) `xclas721.xclas721-theme` - 深青色应用主题，附带匹配的代码和终端配色。
+- [Xcode Dark](https://github.com/sooster910/orca-xcode-dark) `sooster910.xcode-theme` - Xcode Dark app, editor, and terminal theme for Orca
 - [Yotei](https://github.com/bzenky/yotei-orca) `bzenky.yotei-theme` - 灵感来自黎明时紫红色天空的深色主题。包含Yotei、Yotei Midnight和Yotei Dawn，附带匹配的语法和终端配色。
 - [Zinc](https://github.com/monarchmaisuriya/zinc-orca-theme) `monarchmaisuriya.zinc` - 把Paseo的中性Zinc深色配色适配到Orca，附带匹配的编辑器和终端配色。
 
@@ -808,6 +841,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Jsonnet Syntax](https://github.com/mars-crater/orca-jsonnet-syntax) ★2 `mars-crater.jsonnet-syntax` - 为Jsonnet和Libsonnet文件提供语法高亮、注释切换和括号匹配。
 - [Nushell](https://github.com/christianlemer/orca-nushell-syntax) ★2 `christianlemer.nushell-syntax` - 为Nushell脚本（.nu）和数据文件（.nuon）提供语法高亮、注释切换和括号匹配。
 - [C/C++ & CMake Kit](https://github.com/be0hhh/orca-cpp-kit) ★1 `be0hhh.cpp-kit` - C++内联/模板和模块语法的原生风格配色，以及CMake脚本和CMake缓存高亮。
+- [Elixir Language](https://github.com/hongsw/orca-elixir) ★1 `hongsw.elixir` - Syntax highlighting for Elixir, EEx and HEEx (Phoenix) files, plus starter templates for a module, a GenServer, an ExUnit test and a HEEx component.
 - [Rails Syntax](https://github.com/ddantran/orca-rails-syntax) ★1 `ddantran.rails-syntax` - 面向Rails的Ruby和ERB语法高亮，使用Ruby LSP VS Code扩展的语法文件。
 - [Textile](https://github.com/ruchkung/orca-textile) ★1 `ruchkung.textile` - 为Textile文件提供语法高亮和格式化预览。
 - [C# Syntax](https://github.com/gaoshang212/orca-csharp) `gaoshang212.csharp` - 为C#文件提供语法高亮、注释切换和括号配对。
@@ -821,6 +855,7 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 - [Fountain](https://github.com/davidtaboas/orca-fountain-plugin) `davidtaboas.fountain` - Fountain剧本支持：完整语法高亮，剧本视图可按打印页阅读剧本，或在输入时按剧本格式书写，另有页数和角色统计，以及新建剧本模板。
 - [Gherkin](https://github.com/j7-dev/orca-gherkin-syntax) `j7-dev.gherkin-syntax` - 为Gherkin（.feature）文件提供语法高亮，支持英文和中文关键字。
 - [Go Syntax](https://github.com/saltshakerlabs/orca-go-syntax) `saltshakerlabs.go-syntax` - 丰富的Go高亮：类型、函数、参数、字段和常量各有各的颜色。同时高亮go.mod和go.work。
+- [HarmonyOS ArkTS](https://github.com/charleypeng/orca-arkts) `charleypeng.arkts` - Bring HarmonyOS ArkTS to life in Orca with syntax highlighting for .ets files, including decorators, struct declarations, and TypeScript syntax.
 - [Jinja Syntax](https://github.com/alvarovegaromero/orca-jinja-syntax) `alvarovegaromero.jinja-syntax` - Jinja和Jinja2模板高亮（.j2、.jinja、.jinja2），使用VS Code的Better Jinja语法：HTML模板中的HTML、CSS和JavaScript…
 - [Laravel Blade Syntax](https://github.com/flpcovre/orca-blade-syntax) `flpcovre.blade-syntax` - Laravel Blade高亮（.blade.php），支持PHP、HTML、CSS、JavaScript和SQL。
 - [Liquid Syntax](https://github.com/ivo922/liquid-syntax) `ivo922.liquid-syntax` - 为.liquid文件提供Shopify Liquid高亮，文件内的HTML、CSS、JavaScript和{% schema %} JSON同样支持。
@@ -838,10 +873,13 @@ orca plugin install owner/repo           # 直接从 GitHub 仓库安装
 ## 界面语言包
 
 - [Русский язык](https://github.com/kvdecvlt/orca-russian-language) ★3 `kvdecvlt.russian-language` - Полная русская локализация интерфейса Orca.
+- [Українська](https://github.com/olegoliyar-cmd/orca-ukrainian) ★3 `olegoliyar-cmd.oliyar-uk` - 乌克兰语的Orca界面：完整翻译Orca 1.4.282的字符串（26125个键）。
 - [繁體中文（台灣）完整修補](https://github.com/ainlee/orca_zh-hant) ★1 `ainlee.zh-hant-full-patch` - 以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。
 - [Bahasa Indonesia](https://github.com/vann-dev/orca-indonesian-plugin) `vann-dev.indonesian` - 印度尼西亚语的Orca界面。
 - [Italiano](https://github.com/matteoeusebi/orca-italiano) `matteoeusebi.italiano` - 意大利语的Orca界面：完整翻译并使用统一术语表，与Orca 1.4.287对齐。社区包，非官方。
+- [Polski](https://github.com/eszetael/orca-polski) `eszetael.polski` - Orca界面的波兰语翻译，适配1.4.263版本（100%覆盖）。社区包（Eszetael_Lab）。
 - [Tiếng Việt cho Orca](https://github.com/dohaidang/orca-vietnamese-plugin) `dohaidang.vietnamese` - 用越南语使用Orca：AI聊天、设置、Git、SSH和各种工作工具。社区语言包，不运行代码，也不需要任何访问权限。
+- [Tiếng Việt cho Orca](https://github.com/miinwan/orca-vietnamese) `miinwan.vietnamese` - Gói giao diện tiếng Việt cho Orca.
 - [Türkçe (English)](https://github.com/husrevkorpe/orca-turkce) `husrevkorpe.turkce` - Orca界面的土耳其语翻译。较短的标签还会在括号里显示英文原文，方便菜单与英文文档对照。
 - [Ukrainian language pack](https://github.com/mancunianez/orca-ukrainian) `mancunianez.ukrainian` - 把Orca界面翻译成乌克兰语。
 - [日本語（補完）](https://github.com/x-taqu/orca-japanese) `x-taqu.japanese` - 以日语显示Orca界面。用DeepL机器翻译补足内置日语翻译中缺少的文案，属于非官方的社区翻译。

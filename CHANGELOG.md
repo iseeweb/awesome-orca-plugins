@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-12-07
+
+Added (38):
+
+- [0xskars.umlando](https://github.com/0xskars/agent-report-umlando)
+- [ahang008.review-board](https://github.com/ahang008/orca-review-board)
+- [aiurartanis.texzi-origami-orca](https://github.com/aiurartanis/texzi-origami-orca)
+- [andreabuttarelli.feega-orca](https://github.com/andreabuttarelli/feega-orca)
+- [anhvangiang.litellm-usage](https://github.com/anhvangiang/orca-litellm-usage)
+- [aniket-508.monid](https://github.com/aniket-508/monid-orca-plugin)
+- [apple-ouyang.workspace-all-done-notify](https://github.com/apple-ouyang/orca-workspace-all-done-notify)
+- [appricoder.teamwork-orca](https://github.com/appricoder/teamwork-orca)
+- [atherrehan.postgres-studio](https://github.com/atherrehan/orca-postgres)
+- [azmandios.gradianto](https://github.com/azmandios/orca-gradianto)
+- [blaylock1988.markdown-diff](https://github.com/blaylock1988/orca-markdown-diff)
+- [chang-hai.lowrefusal](https://github.com/chang-hai/lowrefusal-integrations)
+- [charleypeng.arkts](https://github.com/charleypeng/orca-arkts)
+- [chengzi0103.workbuddy-balance](https://github.com/chengzi0103/orca-workbuddy-balance)
+- [dixitram.ticket-board](https://github.com/dixitram/orca-ticket-board)
+- [dsbugaev.slicemap](https://github.com/dsbugaev/orca-plugin-slicemap)
+- [eszetael.polski](https://github.com/eszetael/orca-polski)
+- [fireworkofsummer.smart-chat-namer](https://github.com/fireworkofsummer/smart-chat-namer)
+- [gabolaev.amber-crt-screen](https://github.com/gabolaev/amber-crt-screen)
+- [gzw-creator.cstcloud-latex-sync](https://github.com/gzw-creator/orca-latex-sync)
+- [hongsw.elixir](https://github.com/hongsw/orca-elixir)
+- [io-oi-ai.inplain](https://github.com/io-oi-ai/inplain-orca)
+- [isquyet.quota-forecast](https://github.com/isquyet/orca-quota-forecast)
+- [janiceho96.branch-map](https://github.com/janiceho96/orca-plugin-branch-map)
+- [li363920783.office-panel](https://github.com/li363920783/orca-office-panel)
+- [liuqhahah.work-dashboard](https://github.com/liuqhahah/work-dashboard)
+- [meteorpark.devtools](https://github.com/meteorpark/devtools-orca)
+- [miinwan.vietnamese](https://github.com/miinwan/orca-vietnamese)
+- [minyun-code.wei-orca-title](https://github.com/minyun-code/wei-orca-title)
+- [mtsakharov.piu](https://github.com/mtsakharov/piu-orca)
+- [olegoliyar-cmd.oliyar-uk](https://github.com/olegoliyar-cmd/orca-ukrainian)
+- [othmanadi.md-audio-speech](https://github.com/othmanadi/md-audio-orca-plugin)
+- [sooster910.xcode-theme](https://github.com/sooster910/orca-xcode-dark)
+- [tsdsj.decision-gate](https://github.com/tsdsj/orca-decision-gate)
+- [v1cferr.git-sync](https://github.com/v1cferr/orca-git-sync)
+- [vietnguyen1103.session-backup](https://github.com/vietnguyen1103/orca-session-backup)
+- [zhucl1006.needs-you-inbox](https://github.com/zhucl1006/orca-needs-you-inbox)
+- [zjarlin.agent-wrap-up](https://github.com/zjarlin/orca-agent-wrap-up)
+
 ## 2026-12-05
 
 Added (51):

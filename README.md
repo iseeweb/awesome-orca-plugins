@@ -4,31 +4,31 @@
 
 > A curated list of plugins, themes and resources for [Orca](https://github.com/stablyai/orca), the agent development environment by Stably.
 
-Orca has a plugin system since 1.4: app and terminal themes, icon themes, syntaxes, language packs, custom editors, sidebar panels, commands and workers that react to agent events. This list collects **737 plugins** (43 official, 694 community) that pass Orca's catalog checks, grouped by what they do and sorted by GitHub stars.
+Orca has a plugin system since 1.4: app and terminal themes, icon themes, syntaxes, language packs, custom editors, sidebar panels, commands and workers that react to agent events. This list collects **775 plugins** (43 official, 732 community) that pass Orca's catalog checks, grouped by what they do and sorted by GitHub stars.
 
-This page shows the top picks of each category: the 8 plugins with the most GitHub stars (all of them when a category has fewer), plus hand-picked ones. **[See the full list of 737 plugins →](ALL.md)**
+This page shows the top picks of each category: the 8 plugins with the most GitHub stars (all of them when a category has fewer), plus hand-picked ones. **[See the full list of 775 plugins →](ALL.md)**
 
-*Last updated: 2026-12-05. Not affiliated with Stably.* Note: this list is about Orca by Stably, not [Orca Note](https://github.com/sethyuan/awesome-orcanote), OrcaSlicer or the GNOME Orca screen reader.
+*Last updated: 2026-12-07. Not affiliated with Stably.* Note: this list is about Orca by Stably, not [Orca Note](https://github.com/sethyuan/awesome-orcanote), OrcaSlicer or the GNOME Orca screen reader.
 
 ## Contents
 
 - [Getting started](#getting-started)
-- [Agent monitoring & orchestration](#agent-monitoring--orchestration) (8 / 79)
-- [Usage, quota & accounts](#usage-quota--accounts) (8 / 80)
-- [Git, pull requests & code review](#git-pull-requests--code-review) (8 / 104)
-- [Issues, tasks & project management](#issues-tasks--project-management) (8 / 45)
-- [Prompts, skills & MCP](#prompts-skills--mcp) (8 / 20)
-- [Databases, APIs & data](#databases-apis--data) (8 / 31)
-- [Preview, docs & diagrams](#preview-docs--diagrams) (8 / 43)
+- [Agent monitoring & orchestration](#agent-monitoring--orchestration) (8 / 84)
+- [Usage, quota & accounts](#usage-quota--accounts) (8 / 81)
+- [Git, pull requests & code review](#git-pull-requests--code-review) (8 / 112)
+- [Issues, tasks & project management](#issues-tasks--project-management) (8 / 47)
+- [Prompts, skills & MCP](#prompts-skills--mcp) (8 / 22)
+- [Databases, APIs & data](#databases-apis--data) (8 / 33)
+- [Preview, docs & diagrams](#preview-docs--diagrams) (8 / 44)
 - [System, terminal & environment](#system-terminal--environment) (8 / 29)
-- [Notifications & integrations](#notifications--integrations) (8 / 11)
-- [Other tools](#other-tools) (8 / 103)
+- [Notifications & integrations](#notifications--integrations) (8 / 12)
+- [Other tools](#other-tools) (8 / 112)
 - [Custom editors](#custom-editors) (5)
-- [App themes](#app-themes) (8 / 101)
+- [App themes](#app-themes) (8 / 103)
 - [Terminal themes](#terminal-themes) (5)
 - [Icon themes](#icon-themes) (8 / 11)
-- [Language support & syntax](#language-support--syntax) (8 / 44)
-- [UI translations (language packs)](#ui-translations-language-packs) (8 / 9)
+- [Language support & syntax](#language-support--syntax) (8 / 46)
+- [UI translations (language packs)](#ui-translations-language-packs) (8 / 12)
 - [Workspace VM recipes](#workspace-vm-recipes) (8 / 11)
 - [Games & fun](#games--fun) (6)
 - [Resources](#resources)
@@ -51,37 +51,37 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 
 ## Agent monitoring & orchestration
 
-- [Agent Inbox](https://github.com/felix-lj-ct/orca-agent-inbox) ★17 `felix-lj-ct.agent-inbox` - What your agents and scripts wait on you for, in one sidebar panel: workspaces they parked on the board with the reason, and the messages they sent. They call…
-- [Office Tycoon for Orca](https://github.com/palulabs/orca-tycoon) ★10 `palulabs.office-tycoon` - Every agent on your Orca host as a little pixel worker in a tycoon-style office.
+- [Office Tycoon for Orca](https://github.com/palulabs/orca-tycoon) ★12 `palulabs.office-tycoon` - Every agent on your Orca host as a little pixel worker in a tycoon-style office.
 - [Agent Center](https://github.com/klausbegnis/agent-center) ★8 `klausbegnis.agent-center` - A tavern per project where your agents are characters acting out their work. Just watch them, or turn on the idle auto-battler: levels and loot, a settlement…
 - [Agent Deck for Orca](https://github.com/1am/orca-agent-deck) ★8 `1am.agent-deck` - See at a glance which Orca agent needs you. Each pane gets a Stream Deck key that shows its state and focuses the pane when pressed.
-- [Open Source Health](https://github.com/eddiejaoude/orca-plugin-oss-health) ★5 `eddiejaoude.oss-health` - Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.
+- [Open Source Health](https://github.com/eddiejaoude/orca-plugin-oss-health) ★6 `eddiejaoude.oss-health` - Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.
 - [Bot Office](https://github.com/tornadodai/orca-bot-office) ★3 `tornadodai.bot-office` - 2.5D illustrated office tower + built-in Bot Talent Market (24 official templates, 1-click sanitized bundle sharing, upvotes & native hire), interactive…
 - [Pixel Base](https://github.com/chantawatthanyaphattharin/pixel-base) ★3 `chantawatthanyaphattharin.pixel-base` - An isometric pixel-art virtual office for your AI agents. Every agent running in Orca becomes a little office worker: it sits at a desk while it works, raises…
 - [WeChat ClawBot](https://github.com/lukechu88/orca-weixin) ★3 `lukechu88.weixin-clawbot` - Connect WeChat ClawBot (official Tencent iLink protocol) directly to your local Orca bots — QR login, multi-bot routing, and media transfer with zero cloud…
+- [Agent Inbox](https://github.com/anthony-fp/orca-agent-inbox) ★2 `anthony-fp.agent-inbox` - Adds an Agent Inbox tab to the right sidebar. It gives a high-level view of the workspace plan, the questions waiting on your decision, and the bugs your…
 
-[→ All 79 in this category](ALL.md#agent-monitoring--orchestration)
+[→ All 84 in this category](ALL.md#agent-monitoring--orchestration)
 
 **[⬆ back to top](#contents)**
 
 ## Usage, quota & accounts
 
-- [Fleet Monitor](https://github.com/mswdev/orca-fleet-monitor) ★58 `mswdev.fleet-monitor` - System monitor for Orca: live CPU usage, per-core load and memory usage (RAM, swap, memory pressure) for this computer and all your paired remote servers.…
+- [Fleet Monitor](https://github.com/mswdev/orca-fleet-monitor) ★64 `mswdev.fleet-monitor` - System monitor for Orca: live CPU usage, per-core load and memory usage (RAM, swap, memory pressure) for this computer and all your paired remote servers.…
 - [Pitwall](https://github.com/sonthh/orca-pitwall) ★15 `sonthh.pitwall` - A live pit wall for your coding agents: context, cost, subagents and every tool call, in Orca's right sidebar. Read-only, local, no network.
 - [Claude Accounts](https://github.com/baroned1707/orca-claude-accounts) ★14 `baroned1707.claude-accounts` - Add, label, update, remove and switch Claude Code accounts (one-year `claude setup-token` tokens kept in your system secret store), with token checks and…
 - [Agent Pool & Test Queue](https://github.com/victorstochero/orca-agent-pool) ★8 `victorstochero.agent-pool` - Spread agent work across your Claude, Codex and other accounts by the quota each one has left, and run every test through one machine-wide queue so parallel…
+- [Bot Metrics](https://github.com/ngoclinh93qt/orca-bot-metrics) ★6 `ngoclinh93qt.bot-metrics` - See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every…
 - [Usage Insights](https://github.com/etherll/orca-usage-insights) ★5 `etherll.usage-insights` - Charts of your Claude Code, Codex and OpenCode token use and estimated API cost by day, project, model and machine, plus a Breakdown of what the spend went…
-- [Bot Metrics](https://github.com/ngoclinh93qt/orca-bot-metrics) ★4 `ngoclinh93qt.bot-metrics` - See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every…
 - [Dev Toolbox](https://github.com/thailoc-dev/orca-dev-toolbox) ★4 `thailoc-dev.dev-toolbox` - 49 offline developer tools in Orca's sidebar: JWT, certificates, Docker run to Compose, JSON diff, TOML, secret redaction, LLM token counter, ANSI log…
 - [Skill Usage](https://github.com/brodesigns/orca-skill-usage) ★4 `brodesigns.skill-usage` - See which skills, MCP servers, agents and plugins of Claude Code, Codex and Gemini you really use, per project, and what the unused ones cost in context…
 
-[→ All 80 in this category](ALL.md#usage-quota--accounts)
+[→ All 81 in this category](ALL.md#usage-quota--accounts)
 
 **[⬆ back to top](#contents)**
 
 ## Git, pull requests & code review
 
-- [Regia](https://github.com/cryptosecco/orca-regia-plugin) ★32 `cryptosecco.regia` - A control room for your Orca bots: what waits on you, the queue, who works on what and how work flows from bots to pull requests. An optional state file adds…
+- [Regia](https://github.com/cryptosecco/orca-regia-plugin) ★33 `cryptosecco.regia` - A control room for your Orca bots: what waits on you, the queue, who works on what and how work flows from bots to pull requests. An optional state file adds…
 - [DB Studio](https://github.com/oscarbotteri/orca-db-studio) ★14 `oscarbotteri.db-studio` - Browse and query PostgreSQL, MySQL/MariaDB and SQLite from Orca. Reads each worktree's .env to offer its database.
 - [Git Control](https://github.com/satangbudsai/orca-git-extension) ★8 `satangbudsai.git-control` - A Git client inside Orca, with AI: commit graph, commits, merges with a side-by-side conflict resolver, interactive rebase, stashes and worktrees; GitHub,…
 - [Bot World](https://github.com/ddochi-nyang/bot-world-plugin) ★7 `ddochi-nyang.bot-world` - Virtual office, Boss Raid, Git History Theater & Pocket Pet visualizer for Orca bots and live sub-workers (read-only by default, opt-in Quick Send)
@@ -90,22 +90,22 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Pit Wall](https://github.com/juanpe/orca-pit-wall) ★5 `juanpe.pit-wall` - Read-only panel: who is waiting on you, who is working, the state of every worktree and the PRs that need you. Each agent state has its own icon, and only…
 - [Rich Presence for Discord](https://github.com/jondmarien/orca-discord-presence) ★5 `jondmarien.discord-presence` - Shows your Orca workspace, branch and agent state on your Discord profile. Every field is opt-in. Not affiliated with Discord.
 
-[→ All 104 in this category](ALL.md#git-pull-requests--code-review)
+[→ All 112 in this category](ALL.md#git-pull-requests--code-review)
 
 **[⬆ back to top](#contents)**
 
 ## Issues, tasks & project management
 
+- [Ensemble](https://github.com/duegin/orca-ensemble) ★91 `duegin.ensemble` - Run a request with a team of agents: a lead that does intake, a shared task board, plan approval, messages and file claims (team mode), or splits the work…
 - [Beads Board](https://github.com/roflochinsky/beads-orca) ★36 `roflochinsky.beads` - Beads board, handoff previews, documents and personal history for local and explicitly mapped SSH workspaces.
 - [Orchestra](https://github.com/joneszeng/orca-orchestra) ★5 `joneszeng.orchestra` - See and steer Orca orchestration runs on this computer or a saved server: a live task DAG, workers and decisions, with every write previewed before it is sent.
 - [BMAD Tickets Viewer](https://github.com/ivanscm/bmad-tickets-viewer) ★4 `ivanscm.bmad-tickets-viewer` - Read-only viewer for BMAD tickets (initiatives, epics, stories) in the workspace's _bmad-output: a sidebar tree, a kanban board in an editor tab, planning…
 - [OpenSpec](https://github.com/jameslatajan/orca-openspec) ★4 `jameslatajan.openspec` - OpenSpec in Orca: see a workspace's changes and specs (local or in a shared store), open a Kanban board, and start agents to explore, propose, apply, verify…
-- [Simple Todo](https://github.com/csavur/simple-todo) ★3 `csavur.simple-todo` - A to-do list in the sidebar: Markdown to-dos with priorities, due days, tags and lists, tagged with your Orca projects, that you can hand to an agent and…
 - [ToDos Board](https://github.com/uttam-gelot/orca-todos) ★3 `uttam-gelot.todos` - Personal to-dos with custom states, tags, priorities, due dates with reminders, projects, markdown notes, list and board views, and coding agents you start…
 - [Agent Progress for Superpowers](https://github.com/erom/orca-plugin-agent-progress-sp) ★2 `erom.agent-progress-sp` - Requires Superpowers. Shows where each Superpowers plan stands, read from its spec, plan and ledger: the current project's tasks and agents, main checkout and…
 - [ClickUp Tasks](https://github.com/gthjnk/orca-clickup-tasks) ★2 `gthjnk.clickup-tasks` - ClickUp in Orca's sidebar: see the tasks assigned to you, browse Spaces, Folders and Lists, and edit status, priority, due dates, assignees, checklists,…
 
-[→ All 45 in this category](ALL.md#issues-tasks--project-management)
+[→ All 47 in this category](ALL.md#issues-tasks--project-management)
 
 **[⬆ back to top](#contents)**
 
@@ -114,13 +114,13 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Pstack for Orca (Upstream Sync)](https://github.com/yohaneowo/pstack-orca-sync) ★5 `yohaneowo.pstack-orca-sync` - Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity,…
 - [Agent Skills](https://github.com/erom/orca-plugin-agent-skills) ★3 `erom.agent-skills` - Manage the skills of the open project for every agent Orca runs: search skills.sh, add from a repo or a local folder, remove, see which agent reads which skill.
 - [Fluxcut](https://github.com/flux-ai-agent/fluxcut-plugin) ★3 `flux-ai-agent.fluxcut` - Sets up Fluxcut's MCP server and maker skill for Claude Code or Codex in a dedicated Orca terminal. Your agent drives the video steps; you approve them and…
-- [Pstack skills (community port)](https://github.com/tauri-epo/pstack-orca) ★2 `tauri-epo.pstack-orca` - Community port of pstack, Lauren Tan's skill pack for rigorous agent work, with five skills by Matt Pocock. Installs the skills for Claude Code, Codex,…
+- [Pstack skills (community port)](https://github.com/tauri-epo/pstack-orca) ★3 `tauri-epo.pstack-orca` - Community port of pstack, Lauren Tan's skill pack for rigorous agent work, with five skills by Matt Pocock. Installs the skills for Claude Code, Codex,…
 - [Ballast](https://github.com/marcoronline/ballast-orca-plugin) ★1 `marcoronline.ballast` - Shows what weighs on your coding agent's context in a folder (plugins, skills, MCP servers, claude.ai connectors, memory) and turns each item on or off for…
 - [Snippets](https://github.com/chrisluo5311/orca-snippet) ★1 `chrisluo5311.snippets` - Save reusable commands and prompts, search them, and send them to a terminal or copy them in one click.
 - [Strukt Dashboards](https://github.com/ianwelerson/strukt) ★1 `ianwelerson.strukt-dashboards` - Deploys, errors and incidents in an Orca tab, next to the code that causes them. Describe a dashboard and AI builds it on real data from your MCP servers and…
 - [Touchbar Claude](https://github.com/keltuo/touchbar-claude-orca) ★1 `keltuo.touchbar-claude` - Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar: jump to the agent that needs you, answer its permission prompt, send…
 
-[→ All 20 in this category](ALL.md#prompts-skills--mcp)
+[→ All 22 in this category](ALL.md#prompts-skills--mcp)
 
 **[⬆ back to top](#contents)**
 
@@ -135,7 +135,7 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Ork DB](https://github.com/gdulamat/ork-db) ★1 `gdulamat.ork-db` - Browse, search and edit databases from Orca: DDEV and Docker Compose projects detected automatically, any other local or remote one (SSH, read-only) as a…
 - [P-999K](https://github.com/lazy9sascha/p-999k) ★1 `lazy9sascha.p-999k` - Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.
 
-[→ All 31 in this category](ALL.md#databases-apis--data)
+[→ All 33 in this category](ALL.md#databases-apis--data)
 
 **[⬆ back to top](#contents)**
 
@@ -146,24 +146,24 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Better Markdown Preview](https://github.com/sumonta056/orca-better-markdown-preview) ★2 `sumonta056.better-markdown-preview` - Read and edit Markdown in one live preview: colored headings, organized lists, clean tables, highlighted code, callouts, front matter and Mermaid diagrams. To…
 - [Draw.io](https://github.com/lindoo67/drawio-plugin) ★2 `lindoo67.drawio` - Create and edit draw.io flowcharts, architecture diagrams, and multi-page diagrams entirely offline in Orca, with an infinite canvas, collapsible sidebar,…
 - [MilkO Markdown](https://github.com/bigsy/milko) ★2 `bigsy.milko` - Edit Markdown directly in a rendered view, with local spelling and grammar checks powered by Harper. Includes Mermaid diagrams, maths, themes and recoverable…
+- [Presentation Viewer](https://github.com/thailoc-dev/orca-pptx-viewer) ★2 `thailoc-dev.pptx-viewer` - Preview PowerPoint presentations (.pptx, .ppsx, .potx and macro-enabled forms) in Orca, with slide thumbnails, find, speaker notes, zoom and slide navigation.
 - [BPMN & DMN Modeler (Experimental)](https://github.com/miragon/orca-modelers) ★1 `miragon.bpmn-modeler` - Experimental. Open .bpmn and .dmn files as diagrams: view, simulate and lightly model BPMN processes and DMN decisions, and see an agent's changes to the file…
 - [HWP Viewer](https://github.com/choihjin/orca-hwp) ★1 `choihjin.hwp-viewer` - Read-only viewer for Hangul word processor documents (.hwp and .hwpx) inside Orca, drawn page by page with the rhwp engine. An independent project, not…
-- [Markdown Colorize](https://github.com/hadisd/markdown-colorize) ★1 `hadisd.markdown-colorize` - A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.
 
-[→ All 43 in this category](ALL.md#preview-docs--diagrams)
+[→ All 44 in this category](ALL.md#preview-docs--diagrams)
 
 **[⬆ back to top](#contents)**
 
 ## System, terminal & environment
 
 - [OS Vitals](https://github.com/pblobp/orca-plugins) ★6 `pblobp.os-vitals` - A system monitor in the right sidebar and the status bar: live CPU, memory, network, disk, GPU, battery and processes.
+- [LocalDock](https://github.com/incompletebiped/orca-localdock) ★5 `incompletebiped.localdock` - Pull WordPress sites from cPanel servers over SSH, run them locally with DDEV, and sync changes back like Source Control.
 - [Activity Monitor](https://github.com/aamonnaig4/orca-plugins) ★4 `aamonnaig4.activity-monitor` - Live CPU cores, memory, network, disk, GPU and processes in Orca's sidebar, with a health strip that warns before your computer locks up.
-- [LocalDock](https://github.com/incompletebiped/orca-localdock) ★4 `incompletebiped.localdock` - Pull WordPress sites from cPanel servers over SSH, run them locally with DDEV, and sync changes back like Source Control.
 - [SFTP Bridge](https://github.com/hygorfragas/sftp-bridge) ★4 `hygorfragas.sftp-bridge` - Dual-pane and tabbed SFTP browser for Orca SSH hosts and Remote Orca Servers with Remote-to-Remote streaming, pause/resume priority transfer queue,…
 - [Containers](https://github.com/rgarciade/orca-containers) ★2 `rgarciade.containers` - Manage your Docker engine (Colima, Docker Desktop, OrbStack, Podman, Rancher Desktop or any Docker context) and the Compose stacks, containers, ports and logs…
-- [Cyber HQ Radar](https://github.com/peterhiroshi-hub/cyber-hq-radar) ★2 `peterhiroshi-hub.cyber-hq-radar` - All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen…
 - [Docker](https://github.com/serhii-f8/orca-docker) ★1 `serhii-f8.docker` - Manage Docker Compose projects and containers from Orca's sidebar: colour-coded status, Up/Stop/Restart/Down, live logs and a one-click shell.
 - [Docker Logs](https://github.com/eskono/orca-docker-logs) ★1 `eskono.docker-logs` - Docker Compose inside Orca: discover root and nested configs, detect running stacks, resolve .env profiles, and inspect containers, live logs, stats and…
+- [Kubernetes](https://github.com/hlhr202/orca-kubernetes) ★1 `hlhr202.kubernetes` - Explore Kubernetes clusters, workloads, manifests, logs, events, container terminals, port forwards, and Helm repositories/releases directly from Orca.
 
 [→ All 29 in this category](ALL.md#system-terminal--environment)
 
@@ -171,7 +171,7 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 
 ## Notifications & integrations
 
-- [Lark Bot Bridge](https://github.com/aliuda/orca-lark-bot) ★7 `aliuda.lark-bot-bridge` - Bridge a Feishu/Lark self-built bot over persistent WebSocket to your local Orca Bot.
+- [Lark Bot Bridge](https://github.com/aliuda/orca-lark-bot) ★9 `aliuda.lark-bot-bridge` - Bridge a Feishu/Lark self-built bot over persistent WebSocket to your local Orca Bot.
 - [Telegram Bridge](https://github.com/henryma96/orca-telegram-bridge) ★3 `henryma96.telegram-bridge` - Two-way Telegram bot bridge that routes messages to your Orca bots and sends replies back.
 - [Pomodoro](https://github.com/arnaudrinquin/orca-pomodoro) ★2 `arnaudrinquin.pomodoro` - A pomodoro timer in the status bar: click to start or pause, reset in one click, with a sound and a notification when a phase ends.
 - [Telegram Bridge](https://github.com/drecchia/orca-telegram-bridge) ★2 `drecchia.telegram-bridge` - Chat with your Orca bots from Telegram, on any device: one Telegram bot per Orca bot, access lists and roles, groups, voice messages, files both ways and an…
@@ -180,13 +180,13 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Pomodoro](https://github.com/fmcardoso/orca-pomodoro) ★1 `fmcardoso.pomodoro` - A pet tomato that counts your pomodoros: a status bar timer, an animated panel, a break after each focus, and a notification when each one ends.
 - [Ask-form](https://github.com/gabrielvidal1/ask-form-orca) `gabrielvidal1.ask-form` - See the forms your agents open with ask-form: a Forms panel with what waits for you, a status bar count, a notification per new form, the agent that asked,…
 
-[→ All 11 in this category](ALL.md#notifications--integrations)
+[→ All 12 in this category](ALL.md#notifications--integrations)
 
 **[⬆ back to top](#contents)**
 
 ## Other tools
 
-- [ChatStamp](https://github.com/iosrxwy/chatstamp) ★17 `iosrxwy.chatstamp` - Orca 里各个代理的会话结束时，把标题收成 MMDD｜类型｜主题。
+- [对话审查看板](https://github.com/ahang008/orca-review-board) ★51 `ahang008.review-board` - 把助手已回复的对话留在「待我审查」中间态，直到你回复或手动确认完成；支持按工作区筛选、快捷回复与底栏提醒，已完成模块默认隐藏。
 - [Council](https://github.com/vukancekic/orca-council) ★17 `vukancekic.council` - Ask a question in the Council panel: Claude, GPT (Codex) and Gemini (agy) answer blind, a blind Claude chair judges, and you watch it live in an Orca tab.
 - [Feeds](https://github.com/faisalmuhammad/orca-news-feeds) ★11 `faisalmuhammad.news-feeds` - A quiet place for RSS, Hacker News, and public Reddit feeds. Save what catches your eye and pick up where you left off.
 - [GraphiQL for Orca](https://github.com/faisalmuhammad/orca-graphiql) ★10 `faisalmuhammad.graphiql` - A GraphiQL integration for Orca with saved sessions, named environments, schema exploration, and secure authentication.
@@ -195,7 +195,7 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Now Playing](https://github.com/aamonnaig4/orca-plugins) ★4 `aamonnaig4.now-playing` - Control Spotify or Apple Music from Orca: now playing, controls, your library, search, queue and devices, in the sidebar. On a Mac it works with no setup;…
 - [AtMem AI Architect](https://github.com/aetna000/atmem-ai-architect-orca) ★3 `aetna000.atmem-architect` - Explore a runnable AI example, create your own design and download project files inside Orca. Contact: hello@atmem.ai.
 
-[→ All 103 in this category](ALL.md#other-tools)
+[→ All 112 in this category](ALL.md#other-tools)
 
 **[⬆ back to top](#contents)**
 
@@ -220,7 +220,7 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Gruvbox for Orca](https://github.com/stablyai/orca-plugins/tree/main/plugins/gruvbox-theme) 🏅 `stablyai.orca-gruvbox-theme` - Retro warm dark and light application themes, with matching Gruvbox terminal colors.
 - [Night Owl for Orca](https://github.com/stablyai/orca-plugins/tree/main/plugins/night-owl-theme) 🏅 `stablyai.orca-night-owl-theme` - Sarah Drasner's Night Owl, tuned for late-night coding, and its Light Owl daytime companion.
 
-[→ All 101 in this category](ALL.md#app-themes)
+[→ All 103 in this category](ALL.md#app-themes)
 
 **[⬆ back to top](#contents)**
 
@@ -260,22 +260,22 @@ Legend: 🏅 official plugin from Stably · ★ GitHub stars of the source repos
 - [Julia Syntax](https://github.com/stablyai/orca-plugins/tree/main/plugins/julia) 🏅 `stablyai.orca-julia` - Full Julia highlighting for .jl files: macros, string interpolation, types and docstrings.
 - [LaTeX Syntax](https://github.com/stablyai/orca-plugins/tree/main/plugins/latex) 🏅 `stablyai.orca-latex` - Syntax highlighting for LaTeX documents and packages.
 
-[→ All 44 in this category](ALL.md#language-support--syntax)
+[→ All 46 in this category](ALL.md#language-support--syntax)
 
 **[⬆ back to top](#contents)**
 
 ## UI translations (language packs)
 
 - [Русский язык](https://github.com/kvdecvlt/orca-russian-language) ★3 `kvdecvlt.russian-language` - Полная русская локализация интерфейса Orca.
+- [Українська](https://github.com/olegoliyar-cmd/orca-ukrainian) ★3 `olegoliyar-cmd.oliyar-uk` - Інтерфейс Orca українською: повний переклад рядків Orca 1.4.294 (27 705 ключів).
 - [繁體中文（台灣）完整修補](https://github.com/ainlee/orca_zh-hant) ★1 `ainlee.zh-hant-full-patch` - 以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。
 - [Bahasa Indonesia](https://github.com/vann-dev/orca-indonesian-plugin) `vann-dev.indonesian` - Antarmuka Orca dalam bahasa Indonesia.
-- [Italiano](https://github.com/matteoeusebi/orca-italiano) `matteoeusebi.italiano` - L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.291. Pacchetto della community, non…
+- [Italiano](https://github.com/matteoeusebi/orca-italiano) `matteoeusebi.italiano` - L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.293. Pacchetto della community, non…
+- [Polski](https://github.com/eszetael/orca-polski) `eszetael.polski` - Polskie tłumaczenie interfejsu Orca, dopasowane do wersji 1.4.292 (100% pokrycia). Pakiet społecznościowy (Eszetael_Lab).
 - [Tiếng Việt cho Orca](https://github.com/dohaidang/orca-vietnamese-plugin) `dohaidang.vietnamese` - Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.
-- [Türkçe (English)](https://github.com/husrevkorpe/orca-turkce) `husrevkorpe.turkce` - Turkish translation of the Orca interface. Short labels also show the original English in parentheses, so menus stay easy to match with English docs.
-- [Ukrainian language pack](https://github.com/mancunianez/orca-ukrainian) `mancunianez.ukrainian` - Translates the Orca interface into Ukrainian.
-- [日本語（補完）](https://github.com/x-taqu/orca-japanese) `x-taqu.japanese` - Orca の画面を日本語で表示します。内蔵の日本語訳にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。
+- [Tiếng Việt cho Orca](https://github.com/miinwan/orca-vietnamese) `miinwan.vietnamese` - Gói giao diện tiếng Việt cho Orca.
 
-[→ All 9 in this category](ALL.md#ui-translations-language-packs)
+[→ All 12 in this category](ALL.md#ui-translations-language-packs)
 
 **[⬆ back to top](#contents)**
 
